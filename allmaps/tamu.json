@@ -4,6 +4,316 @@
   "@context": "http://www.w3.org/ns/anno.jsonld",
   "items": [
     {
+      "id": "https://annotations.allmaps.org/maps/897c0fb75c68852a",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "created": "2026-11-30T03:49:28.396Z",
+      "modified": "2026-11-30T03:49:28.396Z",
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digitalcollections.library.tamu.edu/iiif/2/e1b%2Fimage-162page32-1402dde8-5bd8-4754-83ec-d78dd597f794.jp2",
+          "type": "ImageService2",
+          "height": 6498,
+          "width": 5508,
+          "partOf": [
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/051eda69-a89d-48ff-b0f6-bea0ba173e99/iiif/canvas/p34",
+              "type": "Canvas",
+              "label": {
+                "en": [
+                  "Page 32 of Philadelphia folio : Norristown, Germantown, Chester, and Philadelphia quadrangles, Pennsylvania-New Jersey-Delaware"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://digitalcollections.library.tamu.edu/do/e2fc6bf2-69c6-4c42-84f2-329b8b5834a1/metadata/iiifmanifest3cws_multiple/default.jsonld",
+                  "type": "Manifest",
+                  "label": {
+                    "en": [
+                      "Philadelphia folio : Norristown, Germantown, Chester, and Philadelphia quadrangles, Pennsylvania-New Jersey-Delaware"
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "provider": [
+            {
+              "label": {
+                "none": [
+                  "Texas A&M University Libraries"
+                ]
+              },
+              "homepage": [
+                {
+                  "id": "https://library.tamu.edu/"
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"5508\" height=\"6498\"><polygon points=\"503,468 491,5727 4549,5720 4544,464\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                1246,
+                4473
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -75.2028242864695,
+                39.8100265998242
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                3975,
+                559
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -75.03502465214035,
+                39.99594434078776
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                1488,
+                731
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -75.18793989227832,
+                39.98793117667816
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                3132,
+                1066
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -75.08755451410602,
+                39.97198974540811
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "id": "https://annotations.allmaps.org/maps/897c0fb75c68852a",
+          "version": "https://annotations.allmaps.org/maps/897c0fb75c68852a@712e4e9406d73495",
+          "image": {
+            "id": "https://annotations.allmaps.org/images/0b58f8095c6728ec",
+            "version": "https://annotations.allmaps.org/images/0b58f8095c6728ec@10c39177d11d3b46",
+            "canvases": [
+              {
+                "id": "https://annotations.allmaps.org/canvases/b7b21fc8d3bcb23a",
+                "manifests": [
+                  {
+                    "id": "https://annotations.allmaps.org/manifests/a03e3dd25cc70f83"
+                  }
+                ]
+              }
+            ]
+          },
+          "scale": 0.189867,
+          "area": 590585225.03
+        }
+      }
+    },
+    {
+      "id": "https://annotations.allmaps.org/maps/8ab809e4beb1cd30",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "created": "2026-11-30T03:43:31.849Z",
+      "modified": "2026-11-30T03:43:31.849Z",
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digitalcollections.library.tamu.edu/iiif/2/680%2Fimage-162page28-8694211f-b1fd-404d-955e-7b151ec92462.jp2",
+          "type": "ImageService2",
+          "height": 6489,
+          "width": 5535,
+          "partOf": [
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/bcdf00f4-f4fb-4957-80d3-e9a2566e9174/iiif/canvas/p30",
+              "type": "Canvas",
+              "label": {
+                "en": [
+                  "Page 28 of Philadelphia folio : Norristown, Germantown, Chester, and Philadelphia quadrangles, Pennsylvania-New Jersey-Delaware"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://digitalcollections.library.tamu.edu/do/e2fc6bf2-69c6-4c42-84f2-329b8b5834a1/metadata/iiifmanifest3cws_multiple/default.jsonld",
+                  "type": "Manifest",
+                  "label": {
+                    "en": [
+                      "Philadelphia folio : Norristown, Germantown, Chester, and Philadelphia quadrangles, Pennsylvania-New Jersey-Delaware"
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "provider": [
+            {
+              "label": {
+                "none": [
+                  "Texas A&M University Libraries"
+                ]
+              },
+              "homepage": [
+                {
+                  "id": "https://library.tamu.edu/"
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"5535\" height=\"6489\"><polygon points=\"722,537 729,5793 4788,5778 4766,521\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                4196,
+                618
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -75.03508666982574,
+                39.995906393409285
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                2738,
+                3189
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -75.1256197063442,
+                39.87431414187222
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                1475,
+                4540
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -75.20296722224404,
+                39.810037818749464
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                3355,
+                1132
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -75.08764018610756,
+                39.97191398733284
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "id": "https://annotations.allmaps.org/maps/8ab809e4beb1cd30",
+          "version": "https://annotations.allmaps.org/maps/8ab809e4beb1cd30@f8f0964d3cf7d933",
+          "image": {
+            "id": "https://annotations.allmaps.org/images/8daf74552004d34b",
+            "version": "https://annotations.allmaps.org/images/8daf74552004d34b@ed12c55411d7969f",
+            "canvases": [
+              {
+                "id": "https://annotations.allmaps.org/canvases/37f857868bacef41",
+                "manifests": [
+                  {
+                    "id": "https://annotations.allmaps.org/manifests/a03e3dd25cc70f83"
+                  }
+                ]
+              }
+            ]
+          },
+          "scale": 0.189073,
+          "area": 595743434.61
+        }
+      }
+    },
+    {
       "id": "https://annotations.allmaps.org/maps/5682d5fa851752de",
       "type": "Annotation",
       "@context": [
@@ -2886,6 +3196,225 @@
       }
     },
     {
+      "id": "https://annotations.allmaps.org/maps/22f4380fc1a7199e",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "created": "2026-11-25T15:40:07.642Z",
+      "modified": "2026-11-25T15:40:07.642Z",
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digitalcollections.library.tamu.edu/iiif/2/435%2Fimage-service-maps-0038-0001-b849d767-5db9-4038-a3f0-810e5a9690fc.jp2",
+          "type": "ImageService2",
+          "height": 12139,
+          "width": 9218,
+          "partOf": [
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/82fe390d-4808-4196-8568-801593e4abef/iiif/canvas/p1",
+              "type": "Canvas",
+              "label": {
+                "en": [
+                  "215 F.A. Bn. combat diary, September 1945 - 1945 June"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://digitalcollections.library.tamu.edu/do/82fe390d-4808-4196-8568-801593e4abef/metadata/iiifmanifest/default.jsonld",
+                  "type": "Manifest",
+                  "label": {
+                    "en": [
+                      "215 F.A. Bn. combat diary, September 1945 - 1945 June"
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "provider": [
+            {
+              "label": {
+                "none": [
+                  "Texas A&M University Libraries"
+                ]
+              },
+              "homepage": [
+                {
+                  "id": "https://library.tamu.edu/"
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"9218\" height=\"12139\"><polygon points=\"6217,8755 6227,11618 8462,11599 8446,8736\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                8138,
+                10965
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                13.450529561153559,
+                48.57408223765336
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                7562,
+                11213
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                11.524552967278964,
+                48.14468347994281
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                6861,
+                10964
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                9.165267278583997,
+                48.780303471511274
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                6310,
+                9685
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                7.491713078119858,
+                51.528786065438055
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                6617,
+                9481
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                8.5379613787874,
+                52.022474973304185
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                8015,
+                11332
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                13.052555842488857,
+                47.80636665988237
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                7730,
+                9731
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                12.375825640477132,
+                51.367482949269345
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                7976,
+                9136
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                13.384444629707218,
+                52.522312787633915
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "id": "https://annotations.allmaps.org/maps/22f4380fc1a7199e",
+          "version": "https://annotations.allmaps.org/maps/22f4380fc1a7199e@6b67f8e284deff1f",
+          "image": {
+            "id": "https://annotations.allmaps.org/images/4ec4a03dc2525207",
+            "version": "https://annotations.allmaps.org/images/4ec4a03dc2525207@c7a3f0af99f5014f",
+            "canvases": [
+              {
+                "id": "https://annotations.allmaps.org/canvases/afd4b1e151e0d8f2",
+                "manifests": [
+                  {
+                    "id": "https://annotations.allmaps.org/manifests/31ce47106a0ba62f"
+                  }
+                ]
+              }
+            ]
+          },
+          "scale": 0.004129,
+          "area": 374781825313.69
+        }
+      }
+    },
+    {
       "id": "https://annotations.allmaps.org/maps/a2556bce108bea31",
       "type": "Annotation",
       "@context": [
@@ -3288,225 +3817,6 @@
           },
           "scale": 0.004269,
           "area": 343286940001.71
-        }
-      }
-    },
-    {
-      "id": "https://annotations.allmaps.org/maps/22f4380fc1a7199e",
-      "type": "Annotation",
-      "@context": [
-        "http://iiif.io/api/extension/georef/1/context.json",
-        "http://iiif.io/api/presentation/3/context.json"
-      ],
-      "created": "2026-11-25T15:40:07.642Z",
-      "modified": "2026-11-25T15:40:07.642Z",
-      "motivation": "georeferencing",
-      "target": {
-        "type": "SpecificResource",
-        "source": {
-          "id": "https://digitalcollections.library.tamu.edu/iiif/2/435%2Fimage-service-maps-0038-0001-b849d767-5db9-4038-a3f0-810e5a9690fc.jp2",
-          "type": "ImageService2",
-          "height": 12139,
-          "width": 9218,
-          "partOf": [
-            {
-              "id": "https://digitalcollections.library.tamu.edu/do/82fe390d-4808-4196-8568-801593e4abef/iiif/canvas/p1",
-              "type": "Canvas",
-              "label": {
-                "en": [
-                  "215 F.A. Bn. combat diary, September 1945 - 1945 June"
-                ]
-              },
-              "partOf": [
-                {
-                  "id": "https://digitalcollections.library.tamu.edu/do/82fe390d-4808-4196-8568-801593e4abef/metadata/iiifmanifest/default.jsonld",
-                  "type": "Manifest",
-                  "label": {
-                    "en": [
-                      "215 F.A. Bn. combat diary, September 1945 - 1945 June"
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "provider": [
-            {
-              "label": {
-                "none": [
-                  "Texas A&M University Libraries"
-                ]
-              },
-              "homepage": [
-                {
-                  "id": "https://library.tamu.edu/"
-                }
-              ]
-            }
-          ]
-        },
-        "selector": {
-          "type": "SvgSelector",
-          "value": "<svg width=\"9218\" height=\"12139\"><polygon points=\"6217,8755 6227,11618 8462,11599 8446,8736\" /></svg>"
-        }
-      },
-      "body": {
-        "type": "FeatureCollection",
-        "transformation": {
-          "type": "polynomial",
-          "options": {
-            "order": 1
-          }
-        },
-        "features": [
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                8138,
-                10965
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                13.450529561153559,
-                48.57408223765336
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                7562,
-                11213
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                11.524552967278964,
-                48.14468347994281
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                6861,
-                10964
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                9.165267278583997,
-                48.780303471511274
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                6310,
-                9685
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                7.491713078119858,
-                51.528786065438055
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                6617,
-                9481
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                8.5379613787874,
-                52.022474973304185
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                8015,
-                11332
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                13.052555842488857,
-                47.80636665988237
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                7730,
-                9731
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                12.375825640477132,
-                51.367482949269345
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                7976,
-                9136
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                13.384444629707218,
-                52.522312787633915
-              ]
-            }
-          }
-        ],
-        "_allmaps": {
-          "id": "https://annotations.allmaps.org/maps/22f4380fc1a7199e",
-          "version": "https://annotations.allmaps.org/maps/22f4380fc1a7199e@6b67f8e284deff1f",
-          "image": {
-            "id": "https://annotations.allmaps.org/images/4ec4a03dc2525207",
-            "version": "https://annotations.allmaps.org/images/4ec4a03dc2525207@c7a3f0af99f5014f",
-            "canvases": [
-              {
-                "id": "https://annotations.allmaps.org/canvases/afd4b1e151e0d8f2",
-                "manifests": [
-                  {
-                    "id": "https://annotations.allmaps.org/manifests/31ce47106a0ba62f"
-                  }
-                ]
-              }
-            ]
-          },
-          "scale": 0.004129,
-          "area": 374781825313.69
         }
       }
     },
@@ -12605,177 +12915,6 @@
       }
     },
     {
-      "id": "https://annotations.allmaps.org/maps/36cda482d9f723b1",
-      "type": "Annotation",
-      "@context": [
-        "http://iiif.io/api/extension/georef/1/context.json",
-        "http://iiif.io/api/presentation/3/context.json"
-      ],
-      "created": "2026-11-09T03:59:41.441Z",
-      "modified": "2026-11-09T03:59:41.441Z",
-      "motivation": "georeferencing",
-      "target": {
-        "type": "SpecificResource",
-        "source": {
-          "id": "https://digitalcollections.library.tamu.edu/iiif/2/0a7%2Fimage-1607542-a-8cf2ec98-1b40-49a5-8339-101ba96580a0.jp2",
-          "type": "ImageService2",
-          "height": 7205,
-          "width": 11552,
-          "partOf": [
-            {
-              "id": "https://digitalcollections.library.tamu.edu/do/f19d961b-c92a-4633-a144-c94df15c1ed5/iiif/canvas/p1",
-              "type": "Canvas",
-              "label": {
-                "en": [
-                  "1 of 2 images: Colton's Texas"
-                ]
-              },
-              "partOf": [
-                {
-                  "id": "https://digitalcollections.library.tamu.edu/do/f19d961b-c92a-4633-a144-c94df15c1ed5/metadata/iiifmanifest/default.jsonld",
-                  "type": "Manifest",
-                  "label": {
-                    "en": [
-                      "Colton's Texas"
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "provider": [
-            {
-              "label": {
-                "none": [
-                  "Texas A&M University Libraries"
-                ]
-              },
-              "homepage": [
-                {
-                  "id": "https://library.tamu.edu/"
-                }
-              ]
-            }
-          ]
-        },
-        "selector": {
-          "type": "SvgSelector",
-          "value": "<svg width=\"11552\" height=\"7205\"><polygon points=\"861,4296 782,6533 4022,6534 4022,6599 4282,6599 4299,5274 2966,4311\" /></svg>"
-        }
-      },
-      "body": {
-        "type": "FeatureCollection",
-        "transformation": {
-          "type": "polynomial",
-          "options": {
-            "order": 1
-          }
-        },
-        "features": [
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                2892,
-                4313
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -100.0015096483623,
-                36.50064610416523
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                846,
-                4659
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -103.03997213460073,
-                36.05645771664223
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                1101,
-                6091
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -102.61278812721662,
-                34.31576938384792
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                2882,
-                5754
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -100.00240854282586,
-                34.74681493617683
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                2551,
-                6546
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -100.51627300388154,
-                33.83590823072828
-              ]
-            }
-          }
-        ],
-        "_allmaps": {
-          "id": "https://annotations.allmaps.org/maps/36cda482d9f723b1",
-          "version": "https://annotations.allmaps.org/maps/36cda482d9f723b1@2c16680596fed291",
-          "image": {
-            "id": "https://annotations.allmaps.org/images/01d052c8490367be",
-            "version": "https://annotations.allmaps.org/images/01d052c8490367be@eef77f437c255813",
-            "canvases": [
-              {
-                "id": "https://annotations.allmaps.org/canvases/b25965b51e86bca7",
-                "manifests": [
-                  {
-                    "id": "https://annotations.allmaps.org/manifests/223b388bc1f8e52d"
-                  }
-                ]
-              }
-            ]
-          },
-          "scale": 0.007477,
-          "area": 127185704476.18
-        }
-      }
-    },
-    {
       "id": "https://annotations.allmaps.org/maps/5f08df6cfa4214f2",
       "type": "Annotation",
       "@context": [
@@ -13007,6 +13146,177 @@
           },
           "scale": 0.007496,
           "area": 816085333407.74
+        }
+      }
+    },
+    {
+      "id": "https://annotations.allmaps.org/maps/36cda482d9f723b1",
+      "type": "Annotation",
+      "@context": [
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "created": "2026-11-09T03:59:41.441Z",
+      "modified": "2026-11-09T03:59:41.441Z",
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digitalcollections.library.tamu.edu/iiif/2/0a7%2Fimage-1607542-a-8cf2ec98-1b40-49a5-8339-101ba96580a0.jp2",
+          "type": "ImageService2",
+          "height": 7205,
+          "width": 11552,
+          "partOf": [
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/f19d961b-c92a-4633-a144-c94df15c1ed5/iiif/canvas/p1",
+              "type": "Canvas",
+              "label": {
+                "en": [
+                  "1 of 2 images: Colton's Texas"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://digitalcollections.library.tamu.edu/do/f19d961b-c92a-4633-a144-c94df15c1ed5/metadata/iiifmanifest/default.jsonld",
+                  "type": "Manifest",
+                  "label": {
+                    "en": [
+                      "Colton's Texas"
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "provider": [
+            {
+              "label": {
+                "none": [
+                  "Texas A&M University Libraries"
+                ]
+              },
+              "homepage": [
+                {
+                  "id": "https://library.tamu.edu/"
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"11552\" height=\"7205\"><polygon points=\"861,4296 782,6533 4022,6534 4022,6599 4282,6599 4299,5274 2966,4311\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                2892,
+                4313
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -100.0015096483623,
+                36.50064610416523
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                846,
+                4659
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -103.03997213460073,
+                36.05645771664223
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                1101,
+                6091
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -102.61278812721662,
+                34.31576938384792
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                2882,
+                5754
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -100.00240854282586,
+                34.74681493617683
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                2551,
+                6546
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -100.51627300388154,
+                33.83590823072828
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "id": "https://annotations.allmaps.org/maps/36cda482d9f723b1",
+          "version": "https://annotations.allmaps.org/maps/36cda482d9f723b1@2c16680596fed291",
+          "image": {
+            "id": "https://annotations.allmaps.org/images/01d052c8490367be",
+            "version": "https://annotations.allmaps.org/images/01d052c8490367be@eef77f437c255813",
+            "canvases": [
+              {
+                "id": "https://annotations.allmaps.org/canvases/b25965b51e86bca7",
+                "manifests": [
+                  {
+                    "id": "https://annotations.allmaps.org/manifests/223b388bc1f8e52d"
+                  }
+                ]
+              }
+            ]
+          },
+          "scale": 0.007477,
+          "area": 127185704476.18
         }
       }
     },
@@ -26138,7 +26448,7 @@
       }
     },
     {
-      "id": "https://annotations.allmaps.org/maps/f525713ccf568d47",
+      "id": "https://annotations.allmaps.org/maps/fb22adbe988bc2a3",
       "type": "Annotation",
       "@context": [
         "http://iiif.io/api/extension/georef/1/context.json",
@@ -26193,7 +26503,7 @@
         },
         "selector": {
           "type": "SvgSelector",
-          "value": "<svg width=\"11839\" height=\"9255\"><polygon points=\"577,412 548,2478 3343,2463 3336,415\" /></svg>"
+          "value": "<svg width=\"11839\" height=\"9255\"><polygon points=\"8970,7057 8956,8892 11295,8880 11305,7029\" /></svg>"
         }
       },
       "body": {
@@ -26209,15 +26519,15 @@
             "type": "Feature",
             "properties": {
               "resourceCoords": [
-                1390,
-                718
+                9146,
+                8588
               ]
             },
             "geometry": {
               "type": "Point",
               "coordinates": [
-                -10.009948022784954,
-                54.24486599554911
+                -1.9435626762918048,
+                50.691102840350595
               ]
             }
           },
@@ -26225,15 +26535,15 @@
             "type": "Feature",
             "properties": {
               "resourceCoords": [
-                873,
-                2461
+                9959,
+                7108
               ]
             },
             "geometry": {
               "type": "Point",
               "coordinates": [
-                -9.179371043774836,
-                32.7161122092881
+                -1.327561496873784,
+                51.40297462708844
               ]
             }
           },
@@ -26241,15 +26551,15 @@
             "type": "Feature",
             "properties": {
               "resourceCoords": [
-                1743,
-                437
+                10321,
+                8370
               ]
             },
             "geometry": {
               "type": "Point",
               "coordinates": [
-                -5.102627798484917,
-                58.839419768962564
+                -1.09426758307481,
+                50.80228839456436
               ]
             }
           },
@@ -26257,54 +26567,22 @@
             "type": "Feature",
             "properties": {
               "resourceCoords": [
-                2977,
-                566
+                9875,
+                8095
               ]
             },
             "geometry": {
               "type": "Point",
               "coordinates": [
-                27.919985187973424,
-                59.39298869805103
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                2634,
-                2084
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                18.380047070375895,
-                40.21886330739605
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                2181,
-                2303
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                11.096610207550555,
-                36.919630411984684
+                -1.4031658066007253,
+                50.9036831681893
               ]
             }
           }
         ],
         "_allmaps": {
-          "id": "https://annotations.allmaps.org/maps/f525713ccf568d47",
-          "version": "https://annotations.allmaps.org/maps/f525713ccf568d47@0d97fa33b295703d",
+          "id": "https://annotations.allmaps.org/maps/fb22adbe988bc2a3",
+          "version": "https://annotations.allmaps.org/maps/fb22adbe988bc2a3@094c13d3724f30c9",
           "image": {
             "id": "https://annotations.allmaps.org/images/deb609cd479f0a3e",
             "version": "https://annotations.allmaps.org/images/deb609cd479f0a3e@8f49cdcaafa6a590",
@@ -26319,8 +26597,8 @@
               }
             ]
           },
-          "scale": 0.000704,
-          "area": 11519536098085.39
+          "scale": 0.019243,
+          "area": 11630575328.49
         }
       }
     },
@@ -26822,7 +27100,7 @@
       }
     },
     {
-      "id": "https://annotations.allmaps.org/maps/fb22adbe988bc2a3",
+      "id": "https://annotations.allmaps.org/maps/f525713ccf568d47",
       "type": "Annotation",
       "@context": [
         "http://iiif.io/api/extension/georef/1/context.json",
@@ -26877,7 +27155,7 @@
         },
         "selector": {
           "type": "SvgSelector",
-          "value": "<svg width=\"11839\" height=\"9255\"><polygon points=\"8970,7057 8956,8892 11295,8880 11305,7029\" /></svg>"
+          "value": "<svg width=\"11839\" height=\"9255\"><polygon points=\"577,412 548,2478 3343,2463 3336,415\" /></svg>"
         }
       },
       "body": {
@@ -26893,15 +27171,15 @@
             "type": "Feature",
             "properties": {
               "resourceCoords": [
-                9146,
-                8588
+                1390,
+                718
               ]
             },
             "geometry": {
               "type": "Point",
               "coordinates": [
-                -1.9435626762918048,
-                50.691102840350595
+                -10.009948022784954,
+                54.24486599554911
               ]
             }
           },
@@ -26909,15 +27187,15 @@
             "type": "Feature",
             "properties": {
               "resourceCoords": [
-                9959,
-                7108
+                873,
+                2461
               ]
             },
             "geometry": {
               "type": "Point",
               "coordinates": [
-                -1.327561496873784,
-                51.40297462708844
+                -9.179371043774836,
+                32.7161122092881
               ]
             }
           },
@@ -26925,15 +27203,15 @@
             "type": "Feature",
             "properties": {
               "resourceCoords": [
-                10321,
-                8370
+                1743,
+                437
               ]
             },
             "geometry": {
               "type": "Point",
               "coordinates": [
-                -1.09426758307481,
-                50.80228839456436
+                -5.102627798484917,
+                58.839419768962564
               ]
             }
           },
@@ -26941,22 +27219,54 @@
             "type": "Feature",
             "properties": {
               "resourceCoords": [
-                9875,
-                8095
+                2977,
+                566
               ]
             },
             "geometry": {
               "type": "Point",
               "coordinates": [
-                -1.4031658066007253,
-                50.9036831681893
+                27.919985187973424,
+                59.39298869805103
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                2634,
+                2084
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                18.380047070375895,
+                40.21886330739605
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                2181,
+                2303
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                11.096610207550555,
+                36.919630411984684
               ]
             }
           }
         ],
         "_allmaps": {
-          "id": "https://annotations.allmaps.org/maps/fb22adbe988bc2a3",
-          "version": "https://annotations.allmaps.org/maps/fb22adbe988bc2a3@094c13d3724f30c9",
+          "id": "https://annotations.allmaps.org/maps/f525713ccf568d47",
+          "version": "https://annotations.allmaps.org/maps/f525713ccf568d47@0d97fa33b295703d",
           "image": {
             "id": "https://annotations.allmaps.org/images/deb609cd479f0a3e",
             "version": "https://annotations.allmaps.org/images/deb609cd479f0a3e@8f49cdcaafa6a590",
@@ -26971,8 +27281,8 @@
               }
             ]
           },
-          "scale": 0.019243,
-          "area": 11630575328.49
+          "scale": 0.000704,
+          "area": 11519536098085.39
         }
       }
     },
@@ -30359,348 +30669,6 @@
           },
           "scale": 0.08814,
           "area": 2859109807.14
-        }
-      }
-    },
-    {
-      "id": "https://annotations.allmaps.org/maps/ce32ae100e933a29",
-      "type": "Annotation",
-      "@context": [
-        "http://iiif.io/api/extension/georef/1/context.json",
-        "http://iiif.io/api/presentation/3/context.json"
-      ],
-      "created": "2026-10-10T22:55:17.442Z",
-      "modified": "2026-10-10T22:55:17.442Z",
-      "motivation": "georeferencing",
-      "target": {
-        "type": "SpecificResource",
-        "source": {
-          "id": "https://digitalcollections.library.tamu.edu/iiif/2/b20%2Fimage-service-maps-0014-0001-c541e075-3d5c-4ee9-a4d4-85e1beeb90f2.jp2",
-          "type": "ImageService2",
-          "height": 7285,
-          "width": 9057,
-          "partOf": [
-            {
-              "id": "https://digitalcollections.library.tamu.edu/do/32617542-c4dd-4c2b-8209-6a10b76f82c5/iiif/canvas/p1",
-              "type": "Canvas",
-              "label": {
-                "en": [
-                  "The fighting record of the Blackhawks in World War II"
-                ]
-              },
-              "partOf": [
-                {
-                  "id": "https://digitalcollections.library.tamu.edu/do/32617542-c4dd-4c2b-8209-6a10b76f82c5/metadata/iiifmanifest/default.jsonld",
-                  "type": "Manifest",
-                  "label": {
-                    "en": [
-                      "The fighting record of the Blackhawks in World War II"
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "provider": [
-            {
-              "label": {
-                "none": [
-                  "Texas A&M University Libraries"
-                ]
-              },
-              "homepage": [
-                {
-                  "id": "https://library.tamu.edu/"
-                }
-              ]
-            }
-          ]
-        },
-        "selector": {
-          "type": "SvgSelector",
-          "value": "<svg width=\"9057\" height=\"7285\"><polygon points=\"6215,1237 6190,4431 7721,4424 7779,1229\" /></svg>"
-        }
-      },
-      "body": {
-        "type": "FeatureCollection",
-        "transformation": {
-          "type": "polynomial",
-          "options": {
-            "order": 1
-          }
-        },
-        "features": [
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                6894,
-                1703
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                11.067202173377211,
-                49.47698597968852
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                7508,
-                1382
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                11.572062077053602,
-                49.94656735046934
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                7388,
-                4073
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                13.043692543249735,
-                47.802028478763646
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                6518,
-                3013
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                11.432400810726449,
-                48.25873357256236
-              ]
-            }
-          }
-        ],
-        "_allmaps": {
-          "id": "https://annotations.allmaps.org/maps/ce32ae100e933a29",
-          "version": "https://annotations.allmaps.org/maps/ce32ae100e933a29@411b12ee0f027084",
-          "image": {
-            "id": "https://annotations.allmaps.org/images/064446bb2170f26d",
-            "version": "https://annotations.allmaps.org/images/064446bb2170f26d@97b5e5b48d77cddd",
-            "canvases": [
-              {
-                "id": "https://annotations.allmaps.org/canvases/dad1cb248003c9b8",
-                "manifests": [
-                  {
-                    "id": "https://annotations.allmaps.org/manifests/0c98b5ac435c3cbb"
-                  }
-                ]
-              }
-            ]
-          },
-          "scale": 0.010338,
-          "area": 46250117454.74
-        }
-      }
-    },
-    {
-      "id": "https://annotations.allmaps.org/maps/827197020a18c4bb",
-      "type": "Annotation",
-      "@context": [
-        "http://iiif.io/api/extension/georef/1/context.json",
-        "http://iiif.io/api/presentation/3/context.json"
-      ],
-      "created": "2026-10-10T22:55:17.442Z",
-      "modified": "2026-10-10T22:55:17.442Z",
-      "motivation": "georeferencing",
-      "target": {
-        "type": "SpecificResource",
-        "source": {
-          "id": "https://digitalcollections.library.tamu.edu/iiif/2/b20%2Fimage-service-maps-0014-0001-c541e075-3d5c-4ee9-a4d4-85e1beeb90f2.jp2",
-          "type": "ImageService2",
-          "height": 7285,
-          "width": 9057,
-          "partOf": [
-            {
-              "id": "https://digitalcollections.library.tamu.edu/do/32617542-c4dd-4c2b-8209-6a10b76f82c5/iiif/canvas/p1",
-              "type": "Canvas",
-              "label": {
-                "en": [
-                  "The fighting record of the Blackhawks in World War II"
-                ]
-              },
-              "partOf": [
-                {
-                  "id": "https://digitalcollections.library.tamu.edu/do/32617542-c4dd-4c2b-8209-6a10b76f82c5/metadata/iiifmanifest/default.jsonld",
-                  "type": "Manifest",
-                  "label": {
-                    "en": [
-                      "The fighting record of the Blackhawks in World War II"
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "provider": [
-            {
-              "label": {
-                "none": [
-                  "Texas A&M University Libraries"
-                ]
-              },
-              "homepage": [
-                {
-                  "id": "https://library.tamu.edu/"
-                }
-              ]
-            }
-          ]
-        },
-        "selector": {
-          "type": "SvgSelector",
-          "value": "<svg width=\"9057\" height=\"7285\"><polygon points=\"695,1019 652,5733 8360,5751 8409,1037\" /></svg>"
-        }
-      },
-      "body": {
-        "type": "FeatureCollection",
-        "transformation": {
-          "type": "polynomial",
-          "options": {
-            "order": 1
-          }
-        },
-        "features": [
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                907,
-                5043
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                1.2616658458778147,
-                45.84427839125519
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                5582,
-                2757
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                12.860474785752217,
-                50.24225363787383
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                7964,
-                3576
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                19.111250848481973,
-                48.577292570111155
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                3519,
-                4301
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                7.590523197238298,
-                47.54685684421227
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                5140,
-                1107
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                11.754389262282785,
-                52.99074090625939
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                790,
-                2055
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -0.13809137589686316,
-                50.82722819571586
-              ]
-            }
-          }
-        ],
-        "_allmaps": {
-          "id": "https://annotations.allmaps.org/maps/827197020a18c4bb",
-          "version": "https://annotations.allmaps.org/maps/827197020a18c4bb@9f37493d4c2e931f",
-          "image": {
-            "id": "https://annotations.allmaps.org/images/064446bb2170f26d",
-            "version": "https://annotations.allmaps.org/images/064446bb2170f26d@97b5e5b48d77cddd",
-            "canvases": [
-              {
-                "id": "https://annotations.allmaps.org/canvases/dad1cb248003c9b8",
-                "manifests": [
-                  {
-                    "id": "https://annotations.allmaps.org/manifests/0c98b5ac435c3cbb"
-                  }
-                ]
-              }
-            ]
-          },
-          "scale": 0.005202,
-          "area": 1343246788576.15
         }
       }
     }
