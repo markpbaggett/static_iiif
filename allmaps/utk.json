@@ -7,6 +7,7 @@
       "id": "https://annotations.allmaps.org/maps/3a433004e8220f66",
       "type": "Annotation",
       "@context": [
+        "https://schemas.allmaps.org/annotation-metadata/1/context.json",
         "http://iiif.io/api/extension/georef/1/context.json",
         "http://iiif.io/api/presentation/3/context.json"
       ],
@@ -212,6 +213,7 @@
       "id": "https://annotations.allmaps.org/maps/e8b48c458d936a61",
       "type": "Annotation",
       "@context": [
+        "https://schemas.allmaps.org/annotation-metadata/1/context.json",
         "http://iiif.io/api/extension/georef/1/context.json",
         "http://iiif.io/api/presentation/3/context.json"
       ],
@@ -424,6 +426,16 @@
               }
             ]
           },
+          "analysis": {
+            "errors": [
+              "constructingtriangulatedwarpedmapfailed",
+              "constructingwarpedmapfailed",
+              "gcpincompleteresource"
+            ],
+            "warnings": [
+              "gcpoutlier"
+            ]
+          },
           "scale": 11.212576,
           "area": 395868.32
         }
@@ -433,6 +445,7 @@
       "id": "https://annotations.allmaps.org/maps/64f8305bd37a8568",
       "type": "Annotation",
       "@context": [
+        "https://schemas.allmaps.org/annotation-metadata/1/context.json",
         "http://iiif.io/api/extension/georef/1/context.json",
         "http://iiif.io/api/presentation/3/context.json"
       ],

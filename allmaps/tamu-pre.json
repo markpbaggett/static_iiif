@@ -7,6 +7,7 @@
       "id": "https://annotations.allmaps.org/maps/412c506ccdda4cfc",
       "type": "Annotation",
       "@context": [
+        "https://schemas.allmaps.org/annotation-metadata/1/context.json",
         "http://iiif.io/api/extension/georef/1/context.json",
         "http://iiif.io/api/presentation/3/context.json"
       ],
@@ -686,6 +687,14 @@
             "version": "https://annotations.allmaps.org/images/4c225d9d768dbb3b@ccecbc9a0c61f96e",
             "canvases": []
           },
+          "analysis": {
+            "errors": [
+              "constructingtriangulatedwarpedmapfailed",
+              "constructingwarpedmapfailed",
+              "gcpincompleteresource"
+            ],
+            "warnings": []
+          },
           "scale": 0.006743,
           "area": 100201188898.01
         }
@@ -695,6 +704,7 @@
       "id": "https://annotations.allmaps.org/maps/1ce8b269358d3bc4",
       "type": "Annotation",
       "@context": [
+        "https://schemas.allmaps.org/annotation-metadata/1/context.json",
         "http://iiif.io/api/extension/georef/1/context.json",
         "http://iiif.io/api/presentation/3/context.json"
       ],
@@ -1076,6 +1086,7 @@
       "id": "https://annotations.allmaps.org/maps/c558b6cd89a8afd2",
       "type": "Annotation",
       "@context": [
+        "https://schemas.allmaps.org/annotation-metadata/1/context.json",
         "http://iiif.io/api/extension/georef/1/context.json",
         "http://iiif.io/api/presentation/3/context.json"
       ],
@@ -1495,6 +1506,10 @@
                 ]
               }
             ]
+          },
+          "analysis": {
+            "errors": [],
+            "warnings": []
           },
           "year": 1942,
           "scale": 0.00272,
