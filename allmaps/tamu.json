@@ -4,6 +4,115 @@
   "@context": "http://www.w3.org/ns/anno.jsonld",
   "items": [
     {
+      "id": "https://annotations.allmaps.org/maps/bdde3333a83c11b7",
+      "type": "Annotation",
+      "@context": [
+        "https://schemas.allmaps.org/annotation-metadata/1/context.json",
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "created": "2026-12-14T12:45:55.192Z",
+      "modified": "2026-12-14T12:45:55.192Z",
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://digitalcollections.library.tamu.edu/iiif/2/46c%2Fimage-g7650-1535-f72a-edit-73d2e8a7-dd96-47be-8cc2-fc334f5a204b.jp2",
+          "type": "ImageService2",
+          "height": 6783,
+          "width": 8556,
+          "provider": [
+            {
+              "label": {
+                "none": [
+                  "Texas A&M University Libraries"
+                ]
+              },
+              "homepage": [
+                {
+                  "id": "https://library.tamu.edu/"
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"8556\" height=\"6783\"><polygon points=\"680,3506 1770,4984 5902,4687 5693,2497\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                2147,
+                3758
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                72.83044595217336,
+                19.113354829470296
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                1568,
+                3797
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                72.83214635012553,
+                19.116571257236885
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                1636,
+                4716
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                74.12281393296493,
+                20.39443530396578
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "id": "https://annotations.allmaps.org/maps/bdde3333a83c11b7",
+          "version": "https://annotations.allmaps.org/maps/bdde3333a83c11b7@0d70a4d312a92c16",
+          "image": {
+            "id": "https://annotations.allmaps.org/images/a7f94618dfc87438",
+            "version": "https://annotations.allmaps.org/images/a7f94618dfc87438@32e36fb6f0685999",
+            "canvases": []
+          },
+          "scale": 0.224026,
+          "area": 175542293.29
+        }
+      }
+    },
+    {
       "id": "https://annotations.allmaps.org/maps/f3f50a78e589754b",
       "type": "Annotation",
       "@context": [
@@ -9958,167 +10067,6 @@
           "year": 1841,
           "scale": 0.003733,
           "area": 1870214251934.25
-        }
-      }
-    },
-    {
-      "id": "https://annotations.allmaps.org/maps/b1b63aaa0b222ad7",
-      "type": "Annotation",
-      "@context": [
-        "https://schemas.allmaps.org/annotation-metadata/1/context.json",
-        "http://iiif.io/api/extension/georef/1/context.json",
-        "http://iiif.io/api/presentation/3/context.json"
-      ],
-      "created": "2026-11-14T15:38:40.825Z",
-      "modified": "2026-11-14T15:38:40.825Z",
-      "motivation": "georeferencing",
-      "target": {
-        "type": "SpecificResource",
-        "source": {
-          "id": "https://digitalcollections.library.tamu.edu/iiif/2/10e%2Fimage-052pg08-4c75a3e0-b9a2-43b0-88ed-ee86d9fe22af.jp2",
-          "type": "ImageService2",
-          "height": 6496,
-          "width": 5504,
-          "partOf": [
-            {
-              "id": "https://digitalcollections.library.tamu.edu/do/96271524-a50e-42ee-a006-dca6d4d8a33a/iiif/canvas/p10",
-              "type": "Canvas",
-              "label": {
-                "en": [
-                  "Page 8 of Absaroka folio, Crandall and Ishawooa quadrangles, Wyoming"
-                ]
-              },
-              "partOf": [
-                {
-                  "id": "https://digitalcollections.library.tamu.edu/do/11b0e8d8-f60e-448a-b045-366575de8762/metadata/iiifmanifest3cws_multiple/default.jsonld",
-                  "type": "Manifest",
-                  "label": {
-                    "en": [
-                      "Absaroka folio, Crandall and Ishawooa quadrangles, Wyoming"
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "provider": [
-            {
-              "label": {
-                "none": [
-                  "Texas A&M University Libraries"
-                ]
-              },
-              "homepage": [
-                {
-                  "id": "https://library.tamu.edu/"
-                }
-              ]
-            }
-          ]
-        },
-        "selector": {
-          "type": "SvgSelector",
-          "value": "<svg width=\"5504\" height=\"6496\"><polygon points=\"922,623 907,5882 4703,5885 4685,619\" /></svg>"
-        }
-      },
-      "body": {
-        "type": "FeatureCollection",
-        "transformation": {
-          "type": "polynomial",
-          "options": {
-            "order": 1
-          }
-        },
-        "features": [
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                3811,
-                5172
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -109.61700516218029,
-                44.06564728329849
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                2790,
-                4524
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -109.74869752629442,
-                44.130957178492025
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                1147,
-                4518
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -109.9816291951172,
-                44.12851354177246
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                3722,
-                923
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -109.6282706206325,
-                44.46648545041404
-              ]
-            }
-          }
-        ],
-        "_allmaps": {
-          "id": "https://annotations.allmaps.org/maps/b1b63aaa0b222ad7",
-          "version": "https://annotations.allmaps.org/maps/b1b63aaa0b222ad7@bbdf1f265511e83d",
-          "image": {
-            "id": "https://annotations.allmaps.org/images/677a31fd042838e5",
-            "version": "https://annotations.allmaps.org/images/677a31fd042838e5@245c860676f78a0a",
-            "canvases": [
-              {
-                "id": "https://annotations.allmaps.org/canvases/d087fea03732de2e",
-                "manifests": [
-                  {
-                    "id": "https://annotations.allmaps.org/manifests/22071a16ac7d4369"
-                  }
-                ]
-              }
-            ]
-          },
-          "analysis": {
-            "errors": [],
-            "warnings": []
-          },
-          "year": 1899,
-          "scale": 0.093456,
-          "area": 2277238529.03
         }
       }
     }

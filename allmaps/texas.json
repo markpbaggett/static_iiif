@@ -4,6 +4,2484 @@
   "@context": "http://www.w3.org/ns/anno.jsonld",
   "items": [
     {
+      "id": "https://annotations.allmaps.org/maps/331d7827279b5604",
+      "type": "Annotation",
+      "@context": [
+        "https://schemas.allmaps.org/annotation-metadata/1/context.json",
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "created": "2026-12-14T21:34:35.182Z",
+      "modified": "2026-12-14T21:34:35.182Z",
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://iiif.lib.utexas.edu/iiif/2/utldams_utlmaps_b33ee479-fd74-426e-896a-b27f1983ecc8.jp2",
+          "type": "ImageService2",
+          "height": 10288,
+          "width": 8872,
+          "partOf": [
+            {
+              "id": "https://curio.lib.utexas.edu/canvas/Sanborn Fire Insurance Maps [Beaumont, Texas, 1941, Sheet 112].json",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "Sanborn Fire Insurance Maps [Beaumont, Texas, 1941, Sheet 112]"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://curio.lib.utexas.edu/assets/DAMS/utlmaps/utlmaps_b33ee479-fd74-426e-896a-b27f1983ecc8/manifests/2/utlmaps_b33ee479-fd74-426e-896a-b27f1983ecc8.json",
+                  "type": "Manifest",
+                  "label": {
+                    "en": [
+                      "Sanborn Fire Insurance Maps [Beaumont, Texas, 1941, Sheet 112]"
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "provider": [
+            {
+              "label": {
+                "none": [
+                  "University of Texas Libraries"
+                ]
+              },
+              "homepage": [
+                {
+                  "id": "https://lib.utexas.edu/"
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"8872\" height=\"10288\"><polygon points=\"8749,10227 8751,5025 2987,5019 2993,5308 2993,5407 2906,5406 2897,5316 2893,5023 122,5050 117,10185\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                1828,
+                9383
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.12167041437635,
+                30.073481398700256
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                5220,
+                9362
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.11857241360791,
+                30.07351908474772
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                3682,
+                5887
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.12005432688585,
+                30.075959397135463
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "id": "https://annotations.allmaps.org/maps/331d7827279b5604",
+          "version": "https://annotations.allmaps.org/maps/331d7827279b5604@0236ff25fe45f319",
+          "image": {
+            "id": "https://annotations.allmaps.org/images/9e014a2fdde60caf",
+            "version": "https://annotations.allmaps.org/images/9e014a2fdde60caf@de74c5514acbd602",
+            "canvases": [
+              {
+                "id": "https://annotations.allmaps.org/canvases/4f3e94a8c9e4a55a",
+                "manifests": [
+                  {
+                    "id": "https://annotations.allmaps.org/manifests/0098d087940e9ba0"
+                  }
+                ]
+              }
+            ]
+          },
+          "year": 1941,
+          "scale": 12.050208,
+          "area": 307588.07
+        }
+      }
+    },
+    {
+      "id": "https://annotations.allmaps.org/maps/c3a651c0ea3c037d",
+      "type": "Annotation",
+      "@context": [
+        "https://schemas.allmaps.org/annotation-metadata/1/context.json",
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "created": "2026-12-14T21:13:42.532Z",
+      "modified": "2026-12-14T21:13:42.532Z",
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://iiif.lib.utexas.edu/iiif/2/utldams_utlmaps_646e5ce3-14be-40e3-af04-3a34303c447a.jp2",
+          "type": "ImageService2",
+          "height": 10305,
+          "width": 8642,
+          "partOf": [
+            {
+              "id": "https://curio.lib.utexas.edu/canvas/Sanborn Fire Insurance Maps [Beaumont, Texas, 1889, Sheet 6].json",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "Sanborn Fire Insurance Maps [Beaumont, Texas, 1889, Sheet 6]"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://curio.lib.utexas.edu/assets/DAMS/utlmaps/utlmaps_646e5ce3-14be-40e3-af04-3a34303c447a/manifests/2/utlmaps_646e5ce3-14be-40e3-af04-3a34303c447a.json",
+                  "type": "Manifest",
+                  "label": {
+                    "en": [
+                      "Sanborn Fire Insurance Maps [Beaumont, Texas, 1889, Sheet 6]"
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "provider": [
+            {
+              "label": {
+                "none": [
+                  "University of Texas Libraries"
+                ]
+              },
+              "homepage": [
+                {
+                  "id": "https://lib.utexas.edu/"
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"8642\" height=\"10305\"><polygon points=\"0,0 0,10305 8642,10305 8642,0\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                4155,
+                643
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.09926376332025,
+                30.081222744629073
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                4059,
+                3571
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.10012811163014,
+                30.080561085437452
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                1447,
+                3485
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.10089762866937,
+                30.08132903782214
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                1412,
+                735
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.10001349568891,
+                30.081954615477258
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "id": "https://annotations.allmaps.org/maps/c3a651c0ea3c037d",
+          "version": "https://annotations.allmaps.org/maps/c3a651c0ea3c037d@f6cceaa10cbc2a97",
+          "image": {
+            "id": "https://annotations.allmaps.org/images/109f3be7449e5d32",
+            "version": "https://annotations.allmaps.org/images/109f3be7449e5d32@79c45c3dc5385db1",
+            "thumbnail": [
+              {
+                "id": "https://thumbnails.allmaps.org/109f3be7449e5d32/256.webp",
+                "type": "Image",
+                "format": "image/webp",
+                "width": 215,
+                "height": 256
+              },
+              {
+                "id": "https://thumbnails.allmaps.org/109f3be7449e5d32/512.webp",
+                "type": "Image",
+                "format": "image/webp",
+                "width": 429,
+                "height": 512
+              },
+              {
+                "id": "https://thumbnails.allmaps.org/109f3be7449e5d32/1024.webp",
+                "type": "Image",
+                "format": "image/webp",
+                "width": 858,
+                "height": 1023
+              }
+            ],
+            "canvases": [
+              {
+                "id": "https://annotations.allmaps.org/canvases/2fa956d412012ad3",
+                "manifests": [
+                  {
+                    "id": "https://annotations.allmaps.org/manifests/2581560acca0a15b"
+                  }
+                ]
+              }
+            ]
+          },
+          "prominentColors": [
+            {
+              "rgb": [
+                230,
+                225,
+                201
+              ],
+              "share": 0.879
+            },
+            {
+              "rgb": [
+                177,
+                172,
+                148
+              ],
+              "share": 0.041
+            }
+          ],
+          "year": 1889,
+          "scale": 24.951796,
+          "area": 143040.38
+        }
+      }
+    },
+    {
+      "id": "https://annotations.allmaps.org/maps/627086c0ac86b06d",
+      "type": "Annotation",
+      "@context": [
+        "https://schemas.allmaps.org/annotation-metadata/1/context.json",
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "created": "2026-12-14T21:09:40.749Z",
+      "modified": "2026-12-14T21:09:40.749Z",
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://iiif.lib.utexas.edu/iiif/2/utldams_utlmaps_372cc460-fcc9-4f40-8cf2-553eb2aa018b.jp2",
+          "type": "ImageService2",
+          "height": 10296,
+          "width": 8752,
+          "partOf": [
+            {
+              "id": "https://curio.lib.utexas.edu/canvas/Sanborn Fire Insurance Maps [Beaumont, Texas, 1899, Sheet 5].json",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "Sanborn Fire Insurance Maps [Beaumont, Texas, 1899, Sheet 5]"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://curio.lib.utexas.edu/assets/DAMS/utlmaps/utlmaps_372cc460-fcc9-4f40-8cf2-553eb2aa018b/manifests/2/utlmaps_372cc460-fcc9-4f40-8cf2-553eb2aa018b.json",
+                  "type": "Manifest",
+                  "label": {
+                    "en": [
+                      "Sanborn Fire Insurance Maps [Beaumont, Texas, 1899, Sheet 5]"
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "provider": [
+            {
+              "label": {
+                "none": [
+                  "University of Texas Libraries"
+                ]
+              },
+              "homepage": [
+                {
+                  "id": "https://lib.utexas.edu/"
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"8752\" height=\"10296\"><polygon points=\"0,0 0,10296 8752,10296 8752,0\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                5187,
+                7036
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.09669405304268,
+                30.083212405082865
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                6995,
+                9203
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.09754718802118,
+                30.0825392621378
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                728,
+                9761
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.09782091413021,
+                30.084747891358518
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                833,
+                4927
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.09595464231353,
+                30.084781164844628
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                1898,
+                9820
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.0978307576399,
+                30.084336099538877
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                3012,
+                8851
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.09745847142136,
+                30.08395169978708
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                7335,
+                5169
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.09592654556873,
+                30.082479588927583
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "id": "https://annotations.allmaps.org/maps/627086c0ac86b06d",
+          "version": "https://annotations.allmaps.org/maps/627086c0ac86b06d@0207eb9dd5092806",
+          "image": {
+            "id": "https://annotations.allmaps.org/images/4ac62337f9c18f48",
+            "version": "https://annotations.allmaps.org/images/4ac62337f9c18f48@7a295343f7139a95",
+            "canvases": [
+              {
+                "id": "https://annotations.allmaps.org/canvases/a2631a00ad8089aa",
+                "manifests": [
+                  {
+                    "id": "https://annotations.allmaps.org/manifests/5998f2bffc63ca38"
+                  }
+                ]
+              }
+            ]
+          },
+          "year": 1899,
+          "scale": 25.972564,
+          "area": 133581.46
+        }
+      }
+    },
+    {
+      "id": "https://annotations.allmaps.org/maps/fd4e29f499fbae7b",
+      "type": "Annotation",
+      "@context": [
+        "https://schemas.allmaps.org/annotation-metadata/1/context.json",
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "created": "2026-12-14T21:06:30.070Z",
+      "modified": "2026-12-14T21:06:30.070Z",
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://iiif.lib.utexas.edu/iiif/2/utldams_utlmaps_74820e71-68d5-44b2-8d13-9598ad5b8743.jp2",
+          "type": "ImageService2",
+          "height": 10239,
+          "width": 8771,
+          "partOf": [
+            {
+              "id": "https://curio.lib.utexas.edu/canvas/Sanborn Fire Insurance Maps [Beaumont, Texas, 1889, Sheet 3].json",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "Sanborn Fire Insurance Maps [Beaumont, Texas, 1889, Sheet 3]"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://curio.lib.utexas.edu/assets/DAMS/utlmaps/utlmaps_74820e71-68d5-44b2-8d13-9598ad5b8743/manifests/2/utlmaps_74820e71-68d5-44b2-8d13-9598ad5b8743.json",
+                  "type": "Manifest",
+                  "label": {
+                    "en": [
+                      "Sanborn Fire Insurance Maps [Beaumont, Texas, 1889, Sheet 3]"
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "provider": [
+            {
+              "label": {
+                "none": [
+                  "University of Texas Libraries"
+                ]
+              },
+              "homepage": [
+                {
+                  "id": "https://lib.utexas.edu/"
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"8771\" height=\"10239\"><polygon points=\"0,0 0,10239 8771,10239 8771,0\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                8007,
+                7471
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.09790440993883,
+                30.0847437224902
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                5179,
+                7337
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.09787037966133,
+                30.085765640094223
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                2404,
+                5067
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.09693106885761,
+                30.086764521841307
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                5236,
+                9723
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.09882410927389,
+                30.085758534224265
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                7956,
+                2583
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.09596265600386,
+                30.084788797873557
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                2397,
+                9706
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.09884168482044,
+                30.086742406192812
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                2379,
+                7305
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.0978888790759,
+                30.086753136513227
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "id": "https://annotations.allmaps.org/maps/fd4e29f499fbae7b",
+          "version": "https://annotations.allmaps.org/maps/fd4e29f499fbae7b@0b81497e5eb9dd50",
+          "image": {
+            "id": "https://annotations.allmaps.org/images/668150ecea0022d0",
+            "version": "https://annotations.allmaps.org/images/668150ecea0022d0@49ef331bafa1c813",
+            "canvases": [
+              {
+                "id": "https://annotations.allmaps.org/canvases/d42fba86f2beec24",
+                "manifests": [
+                  {
+                    "id": "https://annotations.allmaps.org/manifests/1bf4876224e0a6cd"
+                  }
+                ]
+              }
+            ]
+          },
+          "year": 1889,
+          "scale": 25.531674,
+          "area": 137767.91
+        }
+      }
+    },
+    {
+      "id": "https://annotations.allmaps.org/maps/2bd56bb2279d5065",
+      "type": "Annotation",
+      "@context": [
+        "https://schemas.allmaps.org/annotation-metadata/1/context.json",
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "created": "2026-12-14T21:01:07.040Z",
+      "modified": "2026-12-14T21:01:07.040Z",
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://iiif.lib.utexas.edu/iiif/2/utldams_utlmaps_b563cd26-1fad-4396-8ac4-59f1d363d1ce.jp2",
+          "type": "ImageService2",
+          "height": 10297,
+          "width": 8805,
+          "partOf": [
+            {
+              "id": "https://curio.lib.utexas.edu/canvas/Sanborn Fire Insurance Maps [Beaumont, Texas, 1902, Sheet 5].json",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "Sanborn Fire Insurance Maps [Beaumont, Texas, 1902, Sheet 5]"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://curio.lib.utexas.edu/assets/DAMS/utlmaps/utlmaps_b563cd26-1fad-4396-8ac4-59f1d363d1ce/manifests/2/utlmaps_b563cd26-1fad-4396-8ac4-59f1d363d1ce.json",
+                  "type": "Manifest",
+                  "label": {
+                    "en": [
+                      "Sanborn Fire Insurance Maps [Beaumont, Texas, 1902, Sheet 5]"
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "provider": [
+            {
+              "label": {
+                "none": [
+                  "University of Texas Libraries"
+                ]
+              },
+              "homepage": [
+                {
+                  "id": "https://lib.utexas.edu/"
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"8805\" height=\"10297\"><polygon points=\"0,0 0,10297 8805,10297 8805,0\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                7432,
+                5174
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.09596120337027,
+                30.082480301103033
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                845,
+                4932
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.09593805076642,
+                30.084798567901274
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                3130,
+                8882
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.0974794710316,
+                30.083947597272413
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                7015,
+                9142
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.09755743911245,
+                30.08254167467318
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                3694,
+                4937
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.09592701392053,
+                30.083678094547125
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                1825,
+                9798
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.09783053480663,
+                30.0843384868121
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                830,
+                9785
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.09782637233118,
+                30.08475138513514
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "id": "https://annotations.allmaps.org/maps/2bd56bb2279d5065",
+          "version": "https://annotations.allmaps.org/maps/2bd56bb2279d5065@39ccf8ef8db5dc3f",
+          "image": {
+            "id": "https://annotations.allmaps.org/images/28fbb2cc73292185",
+            "version": "https://annotations.allmaps.org/images/28fbb2cc73292185@ffc0f3477913365a",
+            "thumbnail": [
+              {
+                "id": "https://thumbnails.allmaps.org/28fbb2cc73292185/256.webp",
+                "type": "Image",
+                "format": "image/webp",
+                "width": 219,
+                "height": 256
+              },
+              {
+                "id": "https://thumbnails.allmaps.org/28fbb2cc73292185/512.webp",
+                "type": "Image",
+                "format": "image/webp",
+                "width": 438,
+                "height": 512
+              },
+              {
+                "id": "https://thumbnails.allmaps.org/28fbb2cc73292185/1024.webp",
+                "type": "Image",
+                "format": "image/webp",
+                "width": 875,
+                "height": 1024
+              }
+            ],
+            "canvases": [
+              {
+                "id": "https://annotations.allmaps.org/canvases/65647ff5b9664b13",
+                "manifests": [
+                  {
+                    "id": "https://annotations.allmaps.org/manifests/82e5459bf04d27ef"
+                  }
+                ]
+              }
+            ]
+          },
+          "prominentColors": [
+            {
+              "rgb": [
+                237,
+                234,
+                212
+              ],
+              "share": 0.822
+            },
+            {
+              "rgb": [
+                189,
+                186,
+                164
+              ],
+              "share": 0.056
+            }
+          ],
+          "year": 1902,
+          "scale": 25.998575,
+          "area": 134134.66
+        }
+      }
+    },
+    {
+      "id": "https://annotations.allmaps.org/maps/c144392b6b062235",
+      "type": "Annotation",
+      "@context": [
+        "https://schemas.allmaps.org/annotation-metadata/1/context.json",
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "created": "2026-12-14T20:58:51.507Z",
+      "modified": "2026-12-14T20:58:51.507Z",
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://iiif.lib.utexas.edu/iiif/2/utldams_utlmaps_d7e303c4-7b38-457d-ac5e-9cf23dfd92bf.jp2",
+          "type": "ImageService2",
+          "height": 10338,
+          "width": 8801,
+          "partOf": [
+            {
+              "id": "https://curio.lib.utexas.edu/canvas/Sanborn Fire Insurance Maps [Beaumont, Texas, 1899, Sheet 10].json",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "Sanborn Fire Insurance Maps [Beaumont, Texas, 1899, Sheet 10]"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://curio.lib.utexas.edu/assets/DAMS/utlmaps/utlmaps_d7e303c4-7b38-457d-ac5e-9cf23dfd92bf/manifests/2/utlmaps_d7e303c4-7b38-457d-ac5e-9cf23dfd92bf.json",
+                  "type": "Manifest",
+                  "label": {
+                    "en": [
+                      "Sanborn Fire Insurance Maps [Beaumont, Texas, 1899, Sheet 10]"
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "provider": [
+            {
+              "label": {
+                "none": [
+                  "University of Texas Libraries"
+                ]
+              },
+              "homepage": [
+                {
+                  "id": "https://lib.utexas.edu/"
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"8801\" height=\"10338\"><polygon points=\"0,0 0,10338 8801,10338 8801,0\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                3526,
+                390
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.0936643450038,
+                30.08022508697047
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                3527,
+                3177
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.0929193328378,
+                30.07949886055101
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                615,
+                3327
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.09374174847542,
+                30.078825062659163
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                594,
+                395
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.0945366000927,
+                30.07957828829305
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                8336,
+                379
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.09226914031379,
+                30.081318684652388
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                3508,
+                5988
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.09215448285153,
+                30.07874984988449
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                625,
+                6106
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.09299328089286,
+                30.078092738688426
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                573,
+                8987
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.09223150748113,
+                30.077340066334155
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "id": "https://annotations.allmaps.org/maps/c144392b6b062235",
+          "version": "https://annotations.allmaps.org/maps/c144392b6b062235@f1b5422a9f3ff941",
+          "image": {
+            "id": "https://annotations.allmaps.org/images/e565bfe2164843ae",
+            "version": "https://annotations.allmaps.org/images/e565bfe2164843ae@5f5e534d0d169f94",
+            "canvases": [
+              {
+                "id": "https://annotations.allmaps.org/canvases/a19a6c7bab298e43",
+                "manifests": [
+                  {
+                    "id": "https://annotations.allmaps.org/manifests/241824abac9388ae"
+                  }
+                ]
+              }
+            ]
+          },
+          "year": 1899,
+          "scale": 26.13837,
+          "area": 133171.58
+        }
+      }
+    },
+    {
+      "id": "https://annotations.allmaps.org/maps/69065979e3ec29f8",
+      "type": "Annotation",
+      "@context": [
+        "https://schemas.allmaps.org/annotation-metadata/1/context.json",
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "created": "2026-12-14T20:53:53.251Z",
+      "modified": "2026-12-14T20:53:53.251Z",
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://iiif.lib.utexas.edu/iiif/2/utldams_utlmaps_417463c8-637c-4239-a5e8-7019a98cb6d9.jp2",
+          "type": "ImageService2",
+          "height": 10067,
+          "width": 8413,
+          "partOf": [
+            {
+              "id": "https://curio.lib.utexas.edu/canvas/Sanborn Fire Insurance Maps [Beaumont, Texas, 1904, Sheet 2].json",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "Sanborn Fire Insurance Maps [Beaumont, Texas, 1904, Sheet 2]"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://curio.lib.utexas.edu/assets/DAMS/utlmaps/utlmaps_417463c8-637c-4239-a5e8-7019a98cb6d9/manifests/2/utlmaps_417463c8-637c-4239-a5e8-7019a98cb6d9.json",
+                  "type": "Manifest",
+                  "label": {
+                    "en": [
+                      "Sanborn Fire Insurance Maps [Beaumont, Texas, 1904, Sheet 2]"
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "provider": [
+            {
+              "label": {
+                "none": [
+                  "University of Texas Libraries"
+                ]
+              },
+              "homepage": [
+                {
+                  "id": "https://lib.utexas.edu/"
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"8413\" height=\"10067\"><polygon points=\"0,0 0,10067 8413,10067 8413,0\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                759,
+                9968
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.10419468086909,
+                30.084036488397118
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                6276,
+                4057
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.1020233823303,
+                30.086137447416775
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                767,
+                1161
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.10427800575,
+                30.087087349065342
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                733,
+                7092
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.10423295388114,
+                30.085049193158852
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                764,
+                4135
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.10427245187049,
+                30.08608957741707
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "id": "https://annotations.allmaps.org/maps/69065979e3ec29f8",
+          "version": "https://annotations.allmaps.org/maps/69065979e3ec29f8@0d78e5f9eb2aa061",
+          "image": {
+            "id": "https://annotations.allmaps.org/images/e19bc4f9bca96115",
+            "version": "https://annotations.allmaps.org/images/e19bc4f9bca96115@53b70289116dab1e",
+            "canvases": [
+              {
+                "id": "https://annotations.allmaps.org/canvases/fe7e660e4bdd4c5d",
+                "manifests": [
+                  {
+                    "id": "https://annotations.allmaps.org/manifests/fd93db148383ffe3"
+                  }
+                ]
+              }
+            ]
+          },
+          "year": 1904,
+          "scale": 25.790262,
+          "area": 127332.55
+        }
+      }
+    },
+    {
+      "id": "https://annotations.allmaps.org/maps/96360437259e526a",
+      "type": "Annotation",
+      "@context": [
+        "https://schemas.allmaps.org/annotation-metadata/1/context.json",
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "created": "2026-12-14T20:47:57.223Z",
+      "modified": "2026-12-14T20:47:57.223Z",
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://iiif.lib.utexas.edu/iiif/2/utldams_utlmaps_445d635e-46d0-4f41-9e16-23a9d9163854.jp2",
+          "type": "ImageService2",
+          "height": 10329,
+          "width": 8732,
+          "partOf": [
+            {
+              "id": "https://curio.lib.utexas.edu/canvas/Sanborn Fire Insurance Maps [Beaumont, Texas, 1894, Sheet 7].json",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "Sanborn Fire Insurance Maps [Beaumont, Texas, 1894, Sheet 7]"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://curio.lib.utexas.edu/assets/DAMS/utlmaps/utlmaps_445d635e-46d0-4f41-9e16-23a9d9163854/manifests/2/utlmaps_445d635e-46d0-4f41-9e16-23a9d9163854.json",
+                  "type": "Manifest",
+                  "label": {
+                    "en": [
+                      "Sanborn Fire Insurance Maps [Beaumont, Texas, 1894, Sheet 7]"
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "provider": [
+            {
+              "label": {
+                "none": [
+                  "University of Texas Libraries"
+                ]
+              },
+              "homepage": [
+                {
+                  "id": "https://lib.utexas.edu/"
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"8732\" height=\"10329\"><polygon points=\"8641,128 5511,106 5496,2119 8604,5901\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                6715,
+                2864
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.0974580111729,
+                30.08393025247307
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                8180,
+                583
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.09685237185188,
+                30.08479695187762
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                8475,
+                4777
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.09672726550944,
+                30.083177002305145
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                5789,
+                1817
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.0978327554309,
+                30.084317339303116
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                5821,
+                594
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.09781758092984,
+                30.084781485559674
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "id": "https://annotations.allmaps.org/maps/96360437259e526a",
+          "version": "https://annotations.allmaps.org/maps/96360437259e526a@b1a2c8c8682bd3d8",
+          "image": {
+            "id": "https://annotations.allmaps.org/images/3a7f11eee5048ac0",
+            "version": "https://annotations.allmaps.org/images/3a7f11eee5048ac0@7fd12869263154e4",
+            "thumbnail": [
+              {
+                "id": "https://thumbnails.allmaps.org/3a7f11eee5048ac0/256.webp",
+                "type": "Image",
+                "format": "image/webp",
+                "width": 216,
+                "height": 256
+              },
+              {
+                "id": "https://thumbnails.allmaps.org/3a7f11eee5048ac0/512.webp",
+                "type": "Image",
+                "format": "image/webp",
+                "width": 433,
+                "height": 512
+              },
+              {
+                "id": "https://thumbnails.allmaps.org/3a7f11eee5048ac0/1024.webp",
+                "type": "Image",
+                "format": "image/webp",
+                "width": 865,
+                "height": 1023
+              }
+            ],
+            "canvases": [
+              {
+                "id": "https://annotations.allmaps.org/canvases/a6141a2d67f91711",
+                "manifests": [
+                  {
+                    "id": "https://annotations.allmaps.org/manifests/8359dadef3718315"
+                  }
+                ]
+              }
+            ]
+          },
+          "year": 1894,
+          "scale": 24.352,
+          "area": 20558.7
+        }
+      }
+    },
+    {
+      "id": "https://annotations.allmaps.org/maps/670c11553840988e",
+      "type": "Annotation",
+      "@context": [
+        "https://schemas.allmaps.org/annotation-metadata/1/context.json",
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "created": "2026-12-14T20:47:57.223Z",
+      "modified": "2026-12-14T20:47:57.223Z",
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://iiif.lib.utexas.edu/iiif/2/utldams_utlmaps_445d635e-46d0-4f41-9e16-23a9d9163854.jp2",
+          "type": "ImageService2",
+          "height": 10329,
+          "width": 8732,
+          "partOf": [
+            {
+              "id": "https://curio.lib.utexas.edu/canvas/Sanborn Fire Insurance Maps [Beaumont, Texas, 1894, Sheet 7].json",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "Sanborn Fire Insurance Maps [Beaumont, Texas, 1894, Sheet 7]"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://curio.lib.utexas.edu/assets/DAMS/utlmaps/utlmaps_445d635e-46d0-4f41-9e16-23a9d9163854/manifests/2/utlmaps_445d635e-46d0-4f41-9e16-23a9d9163854.json",
+                  "type": "Manifest",
+                  "label": {
+                    "en": [
+                      "Sanborn Fire Insurance Maps [Beaumont, Texas, 1894, Sheet 7]"
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "provider": [
+            {
+              "label": {
+                "none": [
+                  "University of Texas Libraries"
+                ]
+              },
+              "homepage": [
+                {
+                  "id": "https://lib.utexas.edu/"
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"8732\" height=\"10329\"><polygon points=\"132,102 73,10202 8573,10220 8598,5902 5493,2118 5510,104\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                2723,
+                880
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.09594002151236,
+                30.084794732071103
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                2603,
+                7193
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.0959245138984,
+                30.08247729410706
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                324,
+                891
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.0970616530601,
+                30.084764440918406
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "id": "https://annotations.allmaps.org/maps/670c11553840988e",
+          "version": "https://annotations.allmaps.org/maps/670c11553840988e@eb223572092de114",
+          "image": {
+            "id": "https://annotations.allmaps.org/images/3a7f11eee5048ac0",
+            "version": "https://annotations.allmaps.org/images/3a7f11eee5048ac0@7fd12869263154e4",
+            "thumbnail": [
+              {
+                "id": "https://thumbnails.allmaps.org/3a7f11eee5048ac0/256.webp",
+                "type": "Image",
+                "format": "image/webp",
+                "width": 216,
+                "height": 256
+              },
+              {
+                "id": "https://thumbnails.allmaps.org/3a7f11eee5048ac0/512.webp",
+                "type": "Image",
+                "format": "image/webp",
+                "width": 433,
+                "height": 512
+              },
+              {
+                "id": "https://thumbnails.allmaps.org/3a7f11eee5048ac0/1024.webp",
+                "type": "Image",
+                "format": "image/webp",
+                "width": 865,
+                "height": 1023
+              }
+            ],
+            "canvases": [
+              {
+                "id": "https://annotations.allmaps.org/canvases/a6141a2d67f91711",
+                "manifests": [
+                  {
+                    "id": "https://annotations.allmaps.org/manifests/8359dadef3718315"
+                  }
+                ]
+              }
+            ]
+          },
+          "year": 1894,
+          "scale": 23.346288,
+          "area": 135226.26
+        }
+      }
+    },
+    {
+      "id": "https://annotations.allmaps.org/maps/1583de33ccbe0810",
+      "type": "Annotation",
+      "@context": [
+        "https://schemas.allmaps.org/annotation-metadata/1/context.json",
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "created": "2026-12-14T20:38:13.489Z",
+      "modified": "2026-12-14T20:38:13.489Z",
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://iiif.lib.utexas.edu/iiif/2/utldams_utlmaps_e6140dc6-3a18-4794-a87a-6a4a37e049e1.jp2",
+          "type": "ImageService2",
+          "height": 10075,
+          "width": 8432,
+          "partOf": [
+            {
+              "id": "https://curio.lib.utexas.edu/canvas/Sanborn Fire Insurance Maps [Beaumont, Texas, 1911, Sheet 43].json",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "Sanborn Fire Insurance Maps [Beaumont, Texas, 1911, Sheet 43]"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://curio.lib.utexas.edu/assets/DAMS/utlmaps/utlmaps_e6140dc6-3a18-4794-a87a-6a4a37e049e1/manifests/2/utlmaps_e6140dc6-3a18-4794-a87a-6a4a37e049e1.json",
+                  "type": "Manifest",
+                  "label": {
+                    "en": [
+                      "Sanborn Fire Insurance Maps [Beaumont, Texas, 1911, Sheet 43]"
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "provider": [
+            {
+              "label": {
+                "none": [
+                  "University of Texas Libraries"
+                ]
+              },
+              "homepage": [
+                {
+                  "id": "https://lib.utexas.edu/"
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"8432\" height=\"10075\"><polygon points=\"0,0 0,10075 8432,10075 8432,0\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                4939,
+                9814
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.09143600061263,
+                30.07256544938986
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                1409,
+                9828
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.09150190734194,
+                30.07386070311655
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                7077,
+                1429
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.08811173755154,
+                30.07189620495136
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                4883,
+                1500
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.08814241448277,
+                30.072698515893165
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "id": "https://annotations.allmaps.org/maps/1583de33ccbe0810",
+          "version": "https://annotations.allmaps.org/maps/1583de33ccbe0810@5153aa4254c21c73",
+          "image": {
+            "id": "https://annotations.allmaps.org/images/34ffc32fbb50269e",
+            "version": "https://annotations.allmaps.org/images/34ffc32fbb50269e@ae9b922c6922df6a",
+            "thumbnail": [
+              {
+                "id": "https://thumbnails.allmaps.org/34ffc32fbb50269e/256.webp",
+                "type": "Image",
+                "format": "image/webp",
+                "width": 214,
+                "height": 256
+              },
+              {
+                "id": "https://thumbnails.allmaps.org/34ffc32fbb50269e/512.webp",
+                "type": "Image",
+                "format": "image/webp",
+                "width": 429,
+                "height": 512
+              },
+              {
+                "id": "https://thumbnails.allmaps.org/34ffc32fbb50269e/1024.webp",
+                "type": "Image",
+                "format": "image/webp",
+                "width": 857,
+                "height": 1024
+              }
+            ],
+            "canvases": [
+              {
+                "id": "https://annotations.allmaps.org/canvases/57758ecb97a83335",
+                "manifests": [
+                  {
+                    "id": "https://annotations.allmaps.org/manifests/1fd02e1c57358c7d"
+                  }
+                ]
+              }
+            ]
+          },
+          "prominentColors": [
+            {
+              "rgb": [
+                245,
+                243,
+                225
+              ],
+              "share": 0.846
+            },
+            {
+              "rgb": [
+                230,
+                224,
+                142
+              ],
+              "share": 0.054
+            }
+          ],
+          "year": 1911,
+          "scale": 25.378281,
+          "area": 131901.96
+        }
+      }
+    },
+    {
+      "id": "https://annotations.allmaps.org/maps/3541abfd0fc2c18e",
+      "type": "Annotation",
+      "@context": [
+        "https://schemas.allmaps.org/annotation-metadata/1/context.json",
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "created": "2026-12-14T20:21:32.941Z",
+      "modified": "2026-12-14T20:21:32.941Z",
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://iiif.lib.utexas.edu/iiif/2/utldams_utlmaps_89ae5db4-cc90-4ac2-b62d-75830fa8a468.jp2",
+          "type": "ImageService2",
+          "height": 10288,
+          "width": 8872,
+          "partOf": [
+            {
+              "id": "https://curio.lib.utexas.edu/canvas/Sanborn Fire Insurance Maps [Beaumont, Texas, 1941, Sheet 24].json",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "Sanborn Fire Insurance Maps [Beaumont, Texas, 1941, Sheet 24]"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://curio.lib.utexas.edu/assets/DAMS/utlmaps/utlmaps_89ae5db4-cc90-4ac2-b62d-75830fa8a468/manifests/2/utlmaps_89ae5db4-cc90-4ac2-b62d-75830fa8a468.json",
+                  "type": "Manifest",
+                  "label": {
+                    "en": [
+                      "Sanborn Fire Insurance Maps [Beaumont, Texas, 1941, Sheet 24]"
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "provider": [
+            {
+              "label": {
+                "none": [
+                  "University of Texas Libraries"
+                ]
+              },
+              "homepage": [
+                {
+                  "id": "https://lib.utexas.edu/"
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"8872\" height=\"10288\"><polygon points=\"0,0 0,10288 8872,10288 8872,0\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                1633,
+                850
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.10435410920573,
+                30.076002469189735
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                7152,
+                9436
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.10058830671237,
+                30.075048003870407
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                1583,
+                6348
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.10291072155239,
+                30.074414406313533
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                7138,
+                6446
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.10135869865202,
+                30.07571921354761
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                4376,
+                3651
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.10291055654383,
+                30.07571347687812
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                7264,
+                954
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.10272593932726,
+                30.07707553068171
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                1497,
+                9141
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.10228742665865,
+                30.073764568515205
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "id": "https://annotations.allmaps.org/maps/3541abfd0fc2c18e",
+          "version": "https://annotations.allmaps.org/maps/3541abfd0fc2c18e@fcd2a730b462de09",
+          "image": {
+            "id": "https://annotations.allmaps.org/images/f973b0295e0016c1",
+            "version": "https://annotations.allmaps.org/images/f973b0295e0016c1@e7142a21f5ed056a",
+            "canvases": [
+              {
+                "id": "https://annotations.allmaps.org/canvases/2a4e7931f5ed3e79",
+                "manifests": [
+                  {
+                    "id": "https://annotations.allmaps.org/manifests/315fb68794cd5d89"
+                  }
+                ]
+              }
+            ]
+          },
+          "year": 1941,
+          "scale": 26.989317,
+          "area": 125305.09
+        }
+      }
+    },
+    {
+      "id": "https://annotations.allmaps.org/maps/d0208033722a8010",
+      "type": "Annotation",
+      "@context": [
+        "https://schemas.allmaps.org/annotation-metadata/1/context.json",
+        "http://iiif.io/api/extension/georef/1/context.json",
+        "http://iiif.io/api/presentation/3/context.json"
+      ],
+      "created": "2026-12-14T20:16:19.538Z",
+      "modified": "2026-12-14T20:16:19.538Z",
+      "motivation": "georeferencing",
+      "target": {
+        "type": "SpecificResource",
+        "source": {
+          "id": "https://iiif.lib.utexas.edu/iiif/2/utldams_utlmaps_74499bb5-57bf-454e-9cd1-85f11ed6f272.jp2",
+          "type": "ImageService2",
+          "height": 10288,
+          "width": 8872,
+          "partOf": [
+            {
+              "id": "https://curio.lib.utexas.edu/canvas/Sanborn Fire Insurance Maps [Beaumont, Texas, 1941, Sheet 21].json",
+              "type": "Canvas",
+              "label": {
+                "none": [
+                  "Sanborn Fire Insurance Maps [Beaumont, Texas, 1941, Sheet 21]"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://curio.lib.utexas.edu/assets/DAMS/utlmaps/utlmaps_74499bb5-57bf-454e-9cd1-85f11ed6f272/manifests/2/utlmaps_74499bb5-57bf-454e-9cd1-85f11ed6f272.json",
+                  "type": "Manifest",
+                  "label": {
+                    "en": [
+                      "Sanborn Fire Insurance Maps [Beaumont, Texas, 1941, Sheet 21]"
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "provider": [
+            {
+              "label": {
+                "none": [
+                  "University of Texas Libraries"
+                ]
+              },
+              "homepage": [
+                {
+                  "id": "https://lib.utexas.edu/"
+                }
+              ]
+            }
+          ]
+        },
+        "selector": {
+          "type": "SvgSelector",
+          "value": "<svg width=\"8872\" height=\"10288\"><polygon points=\"0,0 0,10288 8872,10288 8872,0\" /></svg>"
+        }
+      },
+      "body": {
+        "type": "FeatureCollection",
+        "transformation": {
+          "type": "polynomial",
+          "options": {
+            "order": 1
+          }
+        },
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                2536,
+                3732
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.10884612763523,
+                30.071111257932245
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                8222,
+                888
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.10788619140754,
+                30.07317361599368
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                8204,
+                6623
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.10637937674694,
+                30.071690885008294
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                5386,
+                938
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.1087440072785,
+                30.07251365415432
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                8198,
+                9458
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.10561643787594,
+                30.0709519539257
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                5378,
+                9416
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.10648202526123,
+                30.070293431450082
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                8183,
+                3786
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.10713882183879,
+                30.072439045096743
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                2544,
+                9409
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.10732988800765,
+                30.069628446021255
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                2570,
+                977
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.10960676193994,
+                30.07185318425455
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                5369,
+                3769
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.10800151945196,
+                30.07177063579374
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                5364,
+                6589
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.10723697093181,
+                30.071035427318137
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "resourceCoords": [
+                2531,
+                6537
+              ]
+            },
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -94.10810463855078,
+                30.070370665453055
+              ]
+            }
+          }
+        ],
+        "_allmaps": {
+          "id": "https://annotations.allmaps.org/maps/d0208033722a8010",
+          "version": "https://annotations.allmaps.org/maps/d0208033722a8010@58f0753c8a389062",
+          "image": {
+            "id": "https://annotations.allmaps.org/images/397d21733b8fa8f3",
+            "version": "https://annotations.allmaps.org/images/397d21733b8fa8f3@d1b267c76c4ca452",
+            "thumbnail": [
+              {
+                "id": "https://thumbnails.allmaps.org/397d21733b8fa8f3/256.webp",
+                "type": "Image",
+                "format": "image/webp",
+                "width": 221,
+                "height": 256
+              },
+              {
+                "id": "https://thumbnails.allmaps.org/397d21733b8fa8f3/512.webp",
+                "type": "Image",
+                "format": "image/webp",
+                "width": 442,
+                "height": 512
+              },
+              {
+                "id": "https://thumbnails.allmaps.org/397d21733b8fa8f3/1024.webp",
+                "type": "Image",
+                "format": "image/webp",
+                "width": 883,
+                "height": 1024
+              }
+            ],
+            "canvases": [
+              {
+                "id": "https://annotations.allmaps.org/canvases/e6709a67f213a054",
+                "manifests": [
+                  {
+                    "id": "https://annotations.allmaps.org/manifests/1e02380868647420"
+                  }
+                ]
+              }
+            ]
+          },
+          "prominentColors": [
+            {
+              "rgb": [
+                250,
+                245,
+                233
+              ],
+              "share": 0.877
+            },
+            {
+              "rgb": [
+                241,
+                235,
+                166
+              ],
+              "share": 0.041
+            }
+          ],
+          "year": 1941,
+          "scale": 25.674607,
+          "area": 138466.55
+        }
+      }
+    },
+    {
       "id": "https://annotations.allmaps.org/maps/62e50ac1f53e8967",
       "type": "Annotation",
       "@context": [
@@ -3147,208 +5625,6 @@
           "year": 1899,
           "scale": 25.187774,
           "area": 141603.42
-        }
-      }
-    },
-    {
-      "id": "https://annotations.allmaps.org/maps/c3a651c0ea3c037d",
-      "type": "Annotation",
-      "@context": [
-        "https://schemas.allmaps.org/annotation-metadata/1/context.json",
-        "http://iiif.io/api/extension/georef/1/context.json",
-        "http://iiif.io/api/presentation/3/context.json"
-      ],
-      "created": "2026-11-29T04:00:34.980Z",
-      "modified": "2026-11-29T04:00:34.980Z",
-      "motivation": "georeferencing",
-      "target": {
-        "type": "SpecificResource",
-        "source": {
-          "id": "https://iiif.lib.utexas.edu/iiif/2/utldams_utlmaps_646e5ce3-14be-40e3-af04-3a34303c447a.jp2",
-          "type": "ImageService2",
-          "height": 10305,
-          "width": 8642,
-          "partOf": [
-            {
-              "id": "https://curio.lib.utexas.edu/canvas/Sanborn Fire Insurance Maps [Beaumont, Texas, 1889, Sheet 6].json",
-              "type": "Canvas",
-              "label": {
-                "none": [
-                  "Sanborn Fire Insurance Maps [Beaumont, Texas, 1889, Sheet 6]"
-                ]
-              },
-              "partOf": [
-                {
-                  "id": "https://curio.lib.utexas.edu/assets/DAMS/utlmaps/utlmaps_646e5ce3-14be-40e3-af04-3a34303c447a/manifests/2/utlmaps_646e5ce3-14be-40e3-af04-3a34303c447a.json",
-                  "type": "Manifest",
-                  "label": {
-                    "en": [
-                      "Sanborn Fire Insurance Maps [Beaumont, Texas, 1889, Sheet 6]"
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "provider": [
-            {
-              "label": {
-                "none": [
-                  "University of Texas Libraries"
-                ]
-              },
-              "homepage": [
-                {
-                  "id": "https://lib.utexas.edu/"
-                }
-              ]
-            }
-          ]
-        },
-        "selector": {
-          "type": "SvgSelector",
-          "value": "<svg width=\"8642\" height=\"10305\"><polygon points=\"0,0 0,10305 8642,10305 8642,0\" /></svg>"
-        }
-      },
-      "body": {
-        "type": "FeatureCollection",
-        "transformation": {
-          "type": "polynomial",
-          "options": {
-            "order": 1
-          }
-        },
-        "features": [
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                4022,
-                649
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.09926376332025,
-                30.081222744629073
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                4061,
-                3506
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.10012811163014,
-                30.080561085437452
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                1281,
-                3476
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.10089762866937,
-                30.08132903782214
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                1219,
-                834
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.10001349568891,
-                30.081954615477258
-              ]
-            }
-          }
-        ],
-        "_allmaps": {
-          "id": "https://annotations.allmaps.org/maps/c3a651c0ea3c037d",
-          "version": "https://annotations.allmaps.org/maps/c3a651c0ea3c037d@5aa1d5daa018aa6e",
-          "image": {
-            "id": "https://annotations.allmaps.org/images/109f3be7449e5d32",
-            "version": "https://annotations.allmaps.org/images/109f3be7449e5d32@a6214d9e07919307",
-            "thumbnail": [
-              {
-                "id": "https://thumbnails.allmaps.org/109f3be7449e5d32/256.webp",
-                "type": "Image",
-                "format": "image/webp",
-                "width": 215,
-                "height": 256
-              },
-              {
-                "id": "https://thumbnails.allmaps.org/109f3be7449e5d32/512.webp",
-                "type": "Image",
-                "format": "image/webp",
-                "width": 429,
-                "height": 512
-              },
-              {
-                "id": "https://thumbnails.allmaps.org/109f3be7449e5d32/1024.webp",
-                "type": "Image",
-                "format": "image/webp",
-                "width": 858,
-                "height": 1023
-              }
-            ],
-            "canvases": [
-              {
-                "id": "https://annotations.allmaps.org/canvases/2fa956d412012ad3",
-                "manifests": [
-                  {
-                    "id": "https://annotations.allmaps.org/manifests/2581560acca0a15b"
-                  }
-                ]
-              }
-            ]
-          },
-          "analysis": {
-            "errors": [],
-            "warnings": []
-          },
-          "prominentColors": [
-            {
-              "rgb": [
-                230,
-                225,
-                201
-              ],
-              "share": 0.879
-            },
-            {
-              "rgb": [
-                177,
-                172,
-                148
-              ],
-              "share": 0.041
-            }
-          ],
-          "year": 1889,
-          "scale": 25.073711,
-          "area": 141652.75
         }
       }
     },
@@ -9361,215 +11637,6 @@
       }
     },
     {
-      "id": "https://annotations.allmaps.org/maps/fd4e29f499fbae7b",
-      "type": "Annotation",
-      "@context": [
-        "https://schemas.allmaps.org/annotation-metadata/1/context.json",
-        "http://iiif.io/api/extension/georef/1/context.json",
-        "http://iiif.io/api/presentation/3/context.json"
-      ],
-      "created": "2026-11-28T03:34:41.991Z",
-      "modified": "2026-11-28T03:34:41.991Z",
-      "motivation": "georeferencing",
-      "target": {
-        "type": "SpecificResource",
-        "source": {
-          "id": "https://iiif.lib.utexas.edu/iiif/2/utldams_utlmaps_74820e71-68d5-44b2-8d13-9598ad5b8743.jp2",
-          "type": "ImageService2",
-          "height": 10239,
-          "width": 8771,
-          "partOf": [
-            {
-              "id": "https://curio.lib.utexas.edu/canvas/Sanborn Fire Insurance Maps [Beaumont, Texas, 1889, Sheet 3].json",
-              "type": "Canvas",
-              "label": {
-                "none": [
-                  "Sanborn Fire Insurance Maps [Beaumont, Texas, 1889, Sheet 3]"
-                ]
-              },
-              "partOf": [
-                {
-                  "id": "https://curio.lib.utexas.edu/assets/DAMS/utlmaps/utlmaps_74820e71-68d5-44b2-8d13-9598ad5b8743/manifests/2/utlmaps_74820e71-68d5-44b2-8d13-9598ad5b8743.json",
-                  "type": "Manifest",
-                  "label": {
-                    "en": [
-                      "Sanborn Fire Insurance Maps [Beaumont, Texas, 1889, Sheet 3]"
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "provider": [
-            {
-              "label": {
-                "none": [
-                  "University of Texas Libraries"
-                ]
-              },
-              "homepage": [
-                {
-                  "id": "https://lib.utexas.edu/"
-                }
-              ]
-            }
-          ]
-        },
-        "selector": {
-          "type": "SvgSelector",
-          "value": "<svg width=\"8771\" height=\"10239\"><polygon points=\"0,0 0,10239 8771,10239 8771,0\" /></svg>"
-        }
-      },
-      "body": {
-        "type": "FeatureCollection",
-        "transformation": {
-          "type": "polynomial",
-          "options": {
-            "order": 1
-          }
-        },
-        "features": [
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                8007,
-                7471
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.09790440993883,
-                30.0847437224902
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                5179,
-                7337
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.09787037966133,
-                30.085765640094223
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                2404,
-                5067
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.09693106885761,
-                30.086764521841307
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                5236,
-                9723
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.09882410927389,
-                30.085758534224265
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                7956,
-                2583
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.09596265600386,
-                30.084788797873557
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                2397,
-                9706
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.09884168482044,
-                30.086742406192812
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                2379,
-                7305
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.0978888790759,
-                30.086753136513227
-              ]
-            }
-          }
-        ],
-        "_allmaps": {
-          "id": "https://annotations.allmaps.org/maps/fd4e29f499fbae7b",
-          "version": "https://annotations.allmaps.org/maps/fd4e29f499fbae7b@1d944635853e2257",
-          "image": {
-            "id": "https://annotations.allmaps.org/images/668150ecea0022d0",
-            "version": "https://annotations.allmaps.org/images/668150ecea0022d0@528250a1ff09694e",
-            "canvases": [
-              {
-                "id": "https://annotations.allmaps.org/canvases/d42fba86f2beec24",
-                "manifests": [
-                  {
-                    "id": "https://annotations.allmaps.org/manifests/1bf4876224e0a6cd"
-                  }
-                ]
-              }
-            ]
-          },
-          "analysis": {
-            "errors": [],
-            "warnings": []
-          },
-          "year": 1889,
-          "scale": 25.531674,
-          "area": 137767.91
-        }
-      }
-    },
-    {
       "id": "https://annotations.allmaps.org/maps/10374b06fd6c7f57",
       "type": "Annotation",
       "@context": [
@@ -9848,2331 +11915,6 @@
           "year": 1911,
           "scale": 26.249607,
           "area": 123551.87
-        }
-      }
-    },
-    {
-      "id": "https://annotations.allmaps.org/maps/6b0ce8bf42d4bb66",
-      "type": "Annotation",
-      "@context": [
-        "https://schemas.allmaps.org/annotation-metadata/1/context.json",
-        "http://iiif.io/api/extension/georef/1/context.json",
-        "http://iiif.io/api/presentation/3/context.json"
-      ],
-      "created": "2026-11-28T03:24:51.535Z",
-      "modified": "2026-11-28T03:24:51.535Z",
-      "motivation": "georeferencing",
-      "target": {
-        "type": "SpecificResource",
-        "source": {
-          "id": "https://iiif.lib.utexas.edu/iiif/2/utldams_utlmaps_57c37851-1609-4792-b519-568e690809ca.jp2",
-          "type": "ImageService2",
-          "height": 10091,
-          "width": 8518,
-          "partOf": [
-            {
-              "id": "https://curio.lib.utexas.edu/canvas/Sanborn Fire Insurance Maps [Beaumont, Texas, 1911, Sheet 70].json",
-              "type": "Canvas",
-              "label": {
-                "none": [
-                  "Sanborn Fire Insurance Maps [Beaumont, Texas, 1911, Sheet 70]"
-                ]
-              },
-              "partOf": [
-                {
-                  "id": "https://curio.lib.utexas.edu/assets/DAMS/utlmaps/utlmaps_57c37851-1609-4792-b519-568e690809ca/manifests/2/utlmaps_57c37851-1609-4792-b519-568e690809ca.json",
-                  "type": "Manifest",
-                  "label": {
-                    "en": [
-                      "Sanborn Fire Insurance Maps [Beaumont, Texas, 1911, Sheet 70]"
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "provider": [
-            {
-              "label": {
-                "none": [
-                  "University of Texas Libraries"
-                ]
-              },
-              "homepage": [
-                {
-                  "id": "https://lib.utexas.edu/"
-                }
-              ]
-            }
-          ]
-        },
-        "selector": {
-          "type": "SvgSelector",
-          "value": "<svg width=\"8518\" height=\"10091\"><polygon points=\"0,0 0,10091 8518,10091 8518,0\" /></svg>"
-        }
-      },
-      "body": {
-        "type": "FeatureCollection",
-        "transformation": {
-          "type": "polynomial",
-          "options": {
-            "order": 1
-          }
-        },
-        "features": [
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                7635,
-                3651
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.11063374129247,
-                30.08192962360485
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                1138,
-                6441
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.11340560179009,
-                30.080936105347472
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                1198,
-                406
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.11336834756511,
-                30.08299333787538
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                4182,
-                3543
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.11209108576729,
-                30.081945527780643
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                7700,
-                782
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.11069233762937,
-                30.082913277192134
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                7688,
-                8452
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.11056863015801,
-                30.08040035212487
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                4885,
-                712
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.1118220260618,
-                30.082905031113654
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                417,
-                9850
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.11353577354392,
-                30.079799653045484
-              ]
-            }
-          }
-        ],
-        "_allmaps": {
-          "id": "https://annotations.allmaps.org/maps/6b0ce8bf42d4bb66",
-          "version": "https://annotations.allmaps.org/maps/6b0ce8bf42d4bb66@64467dbdee3e3e78",
-          "image": {
-            "id": "https://annotations.allmaps.org/images/d8e64ddacc83ba72",
-            "version": "https://annotations.allmaps.org/images/d8e64ddacc83ba72@d5e9ceefcdf87275",
-            "canvases": [
-              {
-                "id": "https://annotations.allmaps.org/canvases/e64874c36ee52dfb",
-                "manifests": [
-                  {
-                    "id": "https://annotations.allmaps.org/manifests/a3579b7d743c01cf"
-                  }
-                ]
-              }
-            ]
-          },
-          "analysis": {
-            "errors": [],
-            "warnings": []
-          },
-          "year": 1911,
-          "scale": 25.929623,
-          "area": 127843.73
-        }
-      }
-    },
-    {
-      "id": "https://annotations.allmaps.org/maps/8c2d29d46b88c1a1",
-      "type": "Annotation",
-      "@context": [
-        "https://schemas.allmaps.org/annotation-metadata/1/context.json",
-        "http://iiif.io/api/extension/georef/1/context.json",
-        "http://iiif.io/api/presentation/3/context.json"
-      ],
-      "created": "2026-11-28T03:18:39.062Z",
-      "modified": "2026-11-28T03:18:39.062Z",
-      "motivation": "georeferencing",
-      "target": {
-        "type": "SpecificResource",
-        "source": {
-          "id": "https://iiif.lib.utexas.edu/iiif/2/utldams_utlmaps_52d5c88c-2704-4b62-b09a-eb8f33dbf21f.jp2",
-          "type": "ImageService2",
-          "height": 10093,
-          "width": 8473,
-          "partOf": [
-            {
-              "id": "https://curio.lib.utexas.edu/canvas/Sanborn Fire Insurance Maps [Beaumont, Texas, 1911, Sheet 49].json",
-              "type": "Canvas",
-              "label": {
-                "none": [
-                  "Sanborn Fire Insurance Maps [Beaumont, Texas, 1911, Sheet 49]"
-                ]
-              },
-              "partOf": [
-                {
-                  "id": "https://curio.lib.utexas.edu/assets/DAMS/utlmaps/utlmaps_52d5c88c-2704-4b62-b09a-eb8f33dbf21f/manifests/2/utlmaps_52d5c88c-2704-4b62-b09a-eb8f33dbf21f.json",
-                  "type": "Manifest",
-                  "label": {
-                    "en": [
-                      "Sanborn Fire Insurance Maps [Beaumont, Texas, 1911, Sheet 49]"
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "provider": [
-            {
-              "label": {
-                "none": [
-                  "University of Texas Libraries"
-                ]
-              },
-              "homepage": [
-                {
-                  "id": "https://lib.utexas.edu/"
-                }
-              ]
-            }
-          ]
-        },
-        "selector": {
-          "type": "SvgSelector",
-          "value": "<svg width=\"8473\" height=\"10093\"><polygon points=\"0,0 0,10093 8473,10093 8473,0\" /></svg>"
-        }
-      },
-      "body": {
-        "type": "FeatureCollection",
-        "transformation": {
-          "type": "polynomial",
-          "options": {
-            "order": 1
-          }
-        },
-        "features": [
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                4305,
-                9336
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.09866461651268,
-                30.06706396765962
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                5214,
-                6540
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.09755974047043,
-                30.067470228205437
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                1310,
-                9225
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.09940273247527,
-                30.067825171919296
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                6286,
-                3621
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.0963958530337,
-                30.06786270022715
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                1356,
-                3570
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.09769288764528,
-                30.069141844756487
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                1330,
-                6469
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.0985658490861,
-                30.068471851675728
-              ]
-            }
-          }
-        ],
-        "_allmaps": {
-          "id": "https://annotations.allmaps.org/maps/8c2d29d46b88c1a1",
-          "version": "https://annotations.allmaps.org/maps/8c2d29d46b88c1a1@0f7cb1d979eb10ef",
-          "image": {
-            "id": "https://annotations.allmaps.org/images/acdc5a3bc973bc8d",
-            "version": "https://annotations.allmaps.org/images/acdc5a3bc973bc8d@314d6424eae75656",
-            "canvases": [
-              {
-                "id": "https://annotations.allmaps.org/canvases/e2924ea807d1be11",
-                "manifests": [
-                  {
-                    "id": "https://annotations.allmaps.org/manifests/2d00b48a1d239647"
-                  }
-                ]
-              }
-            ]
-          },
-          "analysis": {
-            "errors": [],
-            "warnings": []
-          },
-          "year": 1911,
-          "scale": 26.041109,
-          "area": 126106.81
-        }
-      }
-    },
-    {
-      "id": "https://annotations.allmaps.org/maps/39a5906009e60023",
-      "type": "Annotation",
-      "@context": [
-        "https://schemas.allmaps.org/annotation-metadata/1/context.json",
-        "http://iiif.io/api/extension/georef/1/context.json",
-        "http://iiif.io/api/presentation/3/context.json"
-      ],
-      "created": "2026-11-28T03:10:13.562Z",
-      "modified": "2026-11-28T03:10:13.562Z",
-      "motivation": "georeferencing",
-      "target": {
-        "type": "SpecificResource",
-        "source": {
-          "id": "https://iiif.lib.utexas.edu/iiif/2/utldams_utlmaps_b2f2db6c-6b4c-4cbb-8c3d-bd39e7147297.jp2",
-          "type": "ImageService2",
-          "height": 10086,
-          "width": 8479,
-          "partOf": [
-            {
-              "id": "https://curio.lib.utexas.edu/canvas/Sanborn Fire Insurance Maps [Beaumont, Texas, 1911, Sheet 51].json",
-              "type": "Canvas",
-              "label": {
-                "none": [
-                  "Sanborn Fire Insurance Maps [Beaumont, Texas, 1911, Sheet 51]"
-                ]
-              },
-              "partOf": [
-                {
-                  "id": "https://curio.lib.utexas.edu/assets/DAMS/utlmaps/utlmaps_b2f2db6c-6b4c-4cbb-8c3d-bd39e7147297/manifests/2/utlmaps_b2f2db6c-6b4c-4cbb-8c3d-bd39e7147297.json",
-                  "type": "Manifest",
-                  "label": {
-                    "en": [
-                      "Sanborn Fire Insurance Maps [Beaumont, Texas, 1911, Sheet 51]"
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "provider": [
-            {
-              "label": {
-                "none": [
-                  "University of Texas Libraries"
-                ]
-              },
-              "homepage": [
-                {
-                  "id": "https://lib.utexas.edu/"
-                }
-              ]
-            }
-          ]
-        },
-        "selector": {
-          "type": "SvgSelector",
-          "value": "<svg width=\"8479\" height=\"10086\"><polygon points=\"0,0 0,10086 8479,10086 8479,0\" /></svg>"
-        }
-      },
-      "body": {
-        "type": "FeatureCollection",
-        "transformation": {
-          "type": "polynomial",
-          "options": {
-            "order": 1
-          }
-        },
-        "features": [
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                5194,
-                5182
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.09744910201296,
-                30.063053146802474
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                8105,
-                396
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.09631731983511,
-                30.064732150125838
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                2277,
-                7990
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.09854504904753,
-                30.062059710578595
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                2356,
-                5164
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.09857684945295,
-                30.063035415388224
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                5205,
-                8002
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.09739987890369,
-                30.062077691855308
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                2383,
-                396
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.09860252406189,
-                30.064700297266725
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                8047,
-                8017
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.096267572269,
-                30.062090525671934
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                8115,
-                5187
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.09628360822325,
-                30.063082035735658
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                5227,
-                375
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.09747677753003,
-                30.06470334567325
-              ]
-            }
-          }
-        ],
-        "_allmaps": {
-          "id": "https://annotations.allmaps.org/maps/39a5906009e60023",
-          "version": "https://annotations.allmaps.org/maps/39a5906009e60023@1dd45b9387ad1da5",
-          "image": {
-            "id": "https://annotations.allmaps.org/images/7c34948a6e07e7a8",
-            "version": "https://annotations.allmaps.org/images/7c34948a6e07e7a8@99f7deb40b26ce85",
-            "canvases": [
-              {
-                "id": "https://annotations.allmaps.org/canvases/d1e611ab67446517",
-                "manifests": [
-                  {
-                    "id": "https://annotations.allmaps.org/manifests/6ef08f74e4ac2d1b"
-                  }
-                ]
-              }
-            ]
-          },
-          "analysis": {
-            "errors": [],
-            "warnings": []
-          },
-          "year": 1911,
-          "scale": 26.074834,
-          "area": 125782.58
-        }
-      }
-    },
-    {
-      "id": "https://annotations.allmaps.org/maps/2bd56bb2279d5065",
-      "type": "Annotation",
-      "@context": [
-        "https://schemas.allmaps.org/annotation-metadata/1/context.json",
-        "http://iiif.io/api/extension/georef/1/context.json",
-        "http://iiif.io/api/presentation/3/context.json"
-      ],
-      "created": "2026-11-28T03:01:32.595Z",
-      "modified": "2026-11-28T03:01:32.595Z",
-      "motivation": "georeferencing",
-      "target": {
-        "type": "SpecificResource",
-        "source": {
-          "id": "https://iiif.lib.utexas.edu/iiif/2/utldams_utlmaps_b563cd26-1fad-4396-8ac4-59f1d363d1ce.jp2",
-          "type": "ImageService2",
-          "height": 10297,
-          "width": 8805,
-          "partOf": [
-            {
-              "id": "https://curio.lib.utexas.edu/canvas/Sanborn Fire Insurance Maps [Beaumont, Texas, 1902, Sheet 5].json",
-              "type": "Canvas",
-              "label": {
-                "none": [
-                  "Sanborn Fire Insurance Maps [Beaumont, Texas, 1902, Sheet 5]"
-                ]
-              },
-              "partOf": [
-                {
-                  "id": "https://curio.lib.utexas.edu/assets/DAMS/utlmaps/utlmaps_b563cd26-1fad-4396-8ac4-59f1d363d1ce/manifests/2/utlmaps_b563cd26-1fad-4396-8ac4-59f1d363d1ce.json",
-                  "type": "Manifest",
-                  "label": {
-                    "en": [
-                      "Sanborn Fire Insurance Maps [Beaumont, Texas, 1902, Sheet 5]"
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "provider": [
-            {
-              "label": {
-                "none": [
-                  "University of Texas Libraries"
-                ]
-              },
-              "homepage": [
-                {
-                  "id": "https://lib.utexas.edu/"
-                }
-              ]
-            }
-          ]
-        },
-        "selector": {
-          "type": "SvgSelector",
-          "value": "<svg width=\"8805\" height=\"10297\"><polygon points=\"0,0 0,10297 8805,10297 8805,0\" /></svg>"
-        }
-      },
-      "body": {
-        "type": "FeatureCollection",
-        "transformation": {
-          "type": "polynomial",
-          "options": {
-            "order": 1
-          }
-        },
-        "features": [
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                7348,
-                5166
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.09592698898219,
-                30.082479452596132
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                842,
-                4930
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.0959603722934,
-                30.08480616409877
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                3130,
-                8882
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.0974794710316,
-                30.083947597272413
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                7015,
-                9142
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.09755743911245,
-                30.08254167467318
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                3694,
-                4937
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.09592701392053,
-                30.083678094547125
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                830,
-                9785
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.09782637233118,
-                30.08475138513514
-              ]
-            }
-          }
-        ],
-        "_allmaps": {
-          "id": "https://annotations.allmaps.org/maps/2bd56bb2279d5065",
-          "version": "https://annotations.allmaps.org/maps/2bd56bb2279d5065@b23a92aa4080d8b6",
-          "image": {
-            "id": "https://annotations.allmaps.org/images/28fbb2cc73292185",
-            "version": "https://annotations.allmaps.org/images/28fbb2cc73292185@e530976b19c3d055",
-            "thumbnail": [
-              {
-                "id": "https://thumbnails.allmaps.org/28fbb2cc73292185/256.webp",
-                "type": "Image",
-                "format": "image/webp",
-                "width": 219,
-                "height": 256
-              },
-              {
-                "id": "https://thumbnails.allmaps.org/28fbb2cc73292185/512.webp",
-                "type": "Image",
-                "format": "image/webp",
-                "width": 438,
-                "height": 512
-              },
-              {
-                "id": "https://thumbnails.allmaps.org/28fbb2cc73292185/1024.webp",
-                "type": "Image",
-                "format": "image/webp",
-                "width": 875,
-                "height": 1024
-              }
-            ],
-            "canvases": [
-              {
-                "id": "https://annotations.allmaps.org/canvases/65647ff5b9664b13",
-                "manifests": [
-                  {
-                    "id": "https://annotations.allmaps.org/manifests/82e5459bf04d27ef"
-                  }
-                ]
-              }
-            ]
-          },
-          "analysis": {
-            "errors": [],
-            "warnings": []
-          },
-          "prominentColors": [
-            {
-              "rgb": [
-                237,
-                234,
-                212
-              ],
-              "share": 0.822
-            },
-            {
-              "rgb": [
-                189,
-                186,
-                164
-              ],
-              "share": 0.056
-            }
-          ],
-          "year": 1902,
-          "scale": 25.809181,
-          "area": 136110.49
-        }
-      }
-    },
-    {
-      "id": "https://annotations.allmaps.org/maps/627086c0ac86b06d",
-      "type": "Annotation",
-      "@context": [
-        "https://schemas.allmaps.org/annotation-metadata/1/context.json",
-        "http://iiif.io/api/extension/georef/1/context.json",
-        "http://iiif.io/api/presentation/3/context.json"
-      ],
-      "created": "2026-11-28T02:58:57.406Z",
-      "modified": "2026-11-28T02:58:57.406Z",
-      "motivation": "georeferencing",
-      "target": {
-        "type": "SpecificResource",
-        "source": {
-          "id": "https://iiif.lib.utexas.edu/iiif/2/utldams_utlmaps_372cc460-fcc9-4f40-8cf2-553eb2aa018b.jp2",
-          "type": "ImageService2",
-          "height": 10296,
-          "width": 8752,
-          "partOf": [
-            {
-              "id": "https://curio.lib.utexas.edu/canvas/Sanborn Fire Insurance Maps [Beaumont, Texas, 1899, Sheet 5].json",
-              "type": "Canvas",
-              "label": {
-                "none": [
-                  "Sanborn Fire Insurance Maps [Beaumont, Texas, 1899, Sheet 5]"
-                ]
-              },
-              "partOf": [
-                {
-                  "id": "https://curio.lib.utexas.edu/assets/DAMS/utlmaps/utlmaps_372cc460-fcc9-4f40-8cf2-553eb2aa018b/manifests/2/utlmaps_372cc460-fcc9-4f40-8cf2-553eb2aa018b.json",
-                  "type": "Manifest",
-                  "label": {
-                    "en": [
-                      "Sanborn Fire Insurance Maps [Beaumont, Texas, 1899, Sheet 5]"
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "provider": [
-            {
-              "label": {
-                "none": [
-                  "University of Texas Libraries"
-                ]
-              },
-              "homepage": [
-                {
-                  "id": "https://lib.utexas.edu/"
-                }
-              ]
-            }
-          ]
-        },
-        "selector": {
-          "type": "SvgSelector",
-          "value": "<svg width=\"8752\" height=\"10296\"><polygon points=\"0,0 0,10296 8752,10296 8752,0\" /></svg>"
-        }
-      },
-      "body": {
-        "type": "FeatureCollection",
-        "transformation": {
-          "type": "polynomial",
-          "options": {
-            "order": 1
-          }
-        },
-        "features": [
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                5187,
-                7036
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.09669405304268,
-                30.083212405082865
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                6995,
-                9203
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.09754718802118,
-                30.0825392621378
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                690,
-                9654
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.09783154973421,
-                30.0847466209346
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                823,
-                4640
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.09595464231353,
-                30.084781164844628
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                1898,
-                9820
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.0978307576399,
-                30.084336099538877
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                3012,
-                8851
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.09745847142136,
-                30.08395169978708
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                7335,
-                5169
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.09592654556873,
-                30.082479588927583
-              ]
-            }
-          }
-        ],
-        "_allmaps": {
-          "id": "https://annotations.allmaps.org/maps/627086c0ac86b06d",
-          "version": "https://annotations.allmaps.org/maps/627086c0ac86b06d@154a0d4d5f44c89b",
-          "image": {
-            "id": "https://annotations.allmaps.org/images/4ac62337f9c18f48",
-            "version": "https://annotations.allmaps.org/images/4ac62337f9c18f48@8f699ce56aed983f",
-            "canvases": [
-              {
-                "id": "https://annotations.allmaps.org/canvases/a2631a00ad8089aa",
-                "manifests": [
-                  {
-                    "id": "https://annotations.allmaps.org/manifests/5998f2bffc63ca38"
-                  }
-                ]
-              }
-            ]
-          },
-          "analysis": {
-            "errors": [],
-            "warnings": []
-          },
-          "year": 1899,
-          "scale": 26.42157,
-          "area": 129079.89
-        }
-      }
-    },
-    {
-      "id": "https://annotations.allmaps.org/maps/b8384376c0ff6b3b",
-      "type": "Annotation",
-      "@context": [
-        "https://schemas.allmaps.org/annotation-metadata/1/context.json",
-        "http://iiif.io/api/extension/georef/1/context.json",
-        "http://iiif.io/api/presentation/3/context.json"
-      ],
-      "created": "2026-11-28T02:54:09.435Z",
-      "modified": "2026-11-28T02:54:09.435Z",
-      "motivation": "georeferencing",
-      "target": {
-        "type": "SpecificResource",
-        "source": {
-          "id": "https://iiif.lib.utexas.edu/iiif/2/utldams_utlmaps_9e4c6b80-1970-4165-9653-4ac0b583ab7b.jp2",
-          "type": "ImageService2",
-          "height": 10288,
-          "width": 8872,
-          "partOf": [
-            {
-              "id": "https://curio.lib.utexas.edu/canvas/Sanborn Fire Insurance Maps [Beaumont, Texas, 1941, Sheet 13].json",
-              "type": "Canvas",
-              "label": {
-                "none": [
-                  "Sanborn Fire Insurance Maps [Beaumont, Texas, 1941, Sheet 13]"
-                ]
-              },
-              "partOf": [
-                {
-                  "id": "https://curio.lib.utexas.edu/assets/DAMS/utlmaps/utlmaps_9e4c6b80-1970-4165-9653-4ac0b583ab7b/manifests/2/utlmaps_9e4c6b80-1970-4165-9653-4ac0b583ab7b.json",
-                  "type": "Manifest",
-                  "label": {
-                    "en": [
-                      "Sanborn Fire Insurance Maps [Beaumont, Texas, 1941, Sheet 13]"
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "provider": [
-            {
-              "label": {
-                "none": [
-                  "University of Texas Libraries"
-                ]
-              },
-              "homepage": [
-                {
-                  "id": "https://lib.utexas.edu/"
-                }
-              ]
-            }
-          ]
-        },
-        "selector": {
-          "type": "SvgSelector",
-          "value": "<svg width=\"8872\" height=\"10288\"><polygon points=\"0,0 0,10288 8872,10288 8872,0\" /></svg>"
-        }
-      },
-      "body": {
-        "type": "FeatureCollection",
-        "transformation": {
-          "type": "polynomial",
-          "options": {
-            "order": 1
-          }
-        },
-        "features": [
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                1494,
-                9429
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.10939714871995,
-                30.07465482733845
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                3795,
-                964
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.11099219159428,
-                30.077452046581044
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                7254,
-                6555
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.10846417202981,
-                30.076752921503342
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                7312,
-                1003
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.10996778004187,
-                30.078244024460716
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                1471,
-                6555
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.11019062490375,
-                30.075429535247963
-              ]
-            }
-          }
-        ],
-        "_allmaps": {
-          "id": "https://annotations.allmaps.org/maps/b8384376c0ff6b3b",
-          "version": "https://annotations.allmaps.org/maps/b8384376c0ff6b3b@657efadf45fe4fa5",
-          "image": {
-            "id": "https://annotations.allmaps.org/images/a9835c55294dc6dc",
-            "version": "https://annotations.allmaps.org/images/a9835c55294dc6dc@ec1c949cb4a2c633",
-            "canvases": [
-              {
-                "id": "https://annotations.allmaps.org/canvases/bda7a5cec0bcaa79",
-                "manifests": [
-                  {
-                    "id": "https://annotations.allmaps.org/manifests/bd927e86701b6e36"
-                  }
-                ]
-              }
-            ]
-          },
-          "analysis": {
-            "errors": [],
-            "warnings": []
-          },
-          "year": 1941,
-          "scale": 25.759544,
-          "area": 137554.92
-        }
-      }
-    },
-    {
-      "id": "https://annotations.allmaps.org/maps/9250dfc13d3d2ae6",
-      "type": "Annotation",
-      "@context": [
-        "https://schemas.allmaps.org/annotation-metadata/1/context.json",
-        "http://iiif.io/api/extension/georef/1/context.json",
-        "http://iiif.io/api/presentation/3/context.json"
-      ],
-      "created": "2026-11-28T02:50:53.862Z",
-      "modified": "2026-11-28T02:50:53.862Z",
-      "motivation": "georeferencing",
-      "target": {
-        "type": "SpecificResource",
-        "source": {
-          "id": "https://iiif.lib.utexas.edu/iiif/2/utldams_utlmaps_e97f6743-c35e-447b-a751-6c528f829e45.jp2",
-          "type": "ImageService2",
-          "height": 10288,
-          "width": 8872,
-          "partOf": [
-            {
-              "id": "https://curio.lib.utexas.edu/canvas/Sanborn Fire Insurance Maps [Beaumont, Texas, 1941, Sheet 9].json",
-              "type": "Canvas",
-              "label": {
-                "none": [
-                  "Sanborn Fire Insurance Maps [Beaumont, Texas, 1941, Sheet 9]"
-                ]
-              },
-              "partOf": [
-                {
-                  "id": "https://curio.lib.utexas.edu/assets/DAMS/utlmaps/utlmaps_e97f6743-c35e-447b-a751-6c528f829e45/manifests/2/utlmaps_e97f6743-c35e-447b-a751-6c528f829e45.json",
-                  "type": "Manifest",
-                  "label": {
-                    "en": [
-                      "Sanborn Fire Insurance Maps [Beaumont, Texas, 1941, Sheet 9]"
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "provider": [
-            {
-              "label": {
-                "none": [
-                  "University of Texas Libraries"
-                ]
-              },
-              "homepage": [
-                {
-                  "id": "https://lib.utexas.edu/"
-                }
-              ]
-            }
-          ]
-        },
-        "selector": {
-          "type": "SvgSelector",
-          "value": "<svg width=\"8872\" height=\"10288\"><polygon points=\"0,0 0,10288 8872,10288 8872,0\" /></svg>"
-        }
-      },
-      "body": {
-        "type": "FeatureCollection",
-        "transformation": {
-          "type": "polynomial",
-          "options": {
-            "order": 1
-          }
-        },
-        "features": [
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                6898,
-                9256
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.1016237927427,
-                30.082043614475168
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                6039,
-                694
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.10419106129218,
-                30.08403471478871
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                1248,
-                9179
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.10333520592242,
-                30.08071937111509
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                1246,
-                6414
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.10406797082723,
-                30.0814315231773
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                4154,
-                2781
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.10416700725406,
-                30.083045023824997
-              ]
-            }
-          }
-        ],
-        "_allmaps": {
-          "id": "https://annotations.allmaps.org/maps/9250dfc13d3d2ae6",
-          "version": "https://annotations.allmaps.org/maps/9250dfc13d3d2ae6@9a9500a454c07859",
-          "image": {
-            "id": "https://annotations.allmaps.org/images/045ad6a12cef2a16",
-            "version": "https://annotations.allmaps.org/images/045ad6a12cef2a16@4203daafb1d0023f",
-            "thumbnail": [
-              {
-                "id": "https://thumbnails.allmaps.org/045ad6a12cef2a16/256.webp",
-                "type": "Image",
-                "format": "image/webp",
-                "width": 221,
-                "height": 256
-              },
-              {
-                "id": "https://thumbnails.allmaps.org/045ad6a12cef2a16/512.webp",
-                "type": "Image",
-                "format": "image/webp",
-                "width": 442,
-                "height": 512
-              },
-              {
-                "id": "https://thumbnails.allmaps.org/045ad6a12cef2a16/1024.webp",
-                "type": "Image",
-                "format": "image/webp",
-                "width": 883,
-                "height": 1024
-              }
-            ],
-            "canvases": [
-              {
-                "id": "https://annotations.allmaps.org/canvases/04cbd7e0f216f54c",
-                "manifests": [
-                  {
-                    "id": "https://annotations.allmaps.org/manifests/206e4786d465658f"
-                  }
-                ]
-              }
-            ]
-          },
-          "analysis": {
-            "errors": [],
-            "warnings": []
-          },
-          "prominentColors": [
-            {
-              "rgb": [
-                249,
-                243,
-                233
-              ],
-              "share": 0.792
-            },
-            {
-              "rgb": [
-                196,
-                191,
-                180
-              ],
-              "share": 0.08
-            }
-          ],
-          "year": 1941,
-          "scale": 25.855194,
-          "area": 136539.05
-        }
-      }
-    },
-    {
-      "id": "https://annotations.allmaps.org/maps/63867d21678ad148",
-      "type": "Annotation",
-      "@context": [
-        "https://schemas.allmaps.org/annotation-metadata/1/context.json",
-        "http://iiif.io/api/extension/georef/1/context.json",
-        "http://iiif.io/api/presentation/3/context.json"
-      ],
-      "created": "2026-11-28T02:41:13.072Z",
-      "modified": "2026-11-28T02:41:13.072Z",
-      "motivation": "georeferencing",
-      "target": {
-        "type": "SpecificResource",
-        "source": {
-          "id": "https://iiif.lib.utexas.edu/iiif/2/utldams_utlmaps_6604d7e6-8070-4458-9342-414eb766d7d1.jp2",
-          "type": "ImageService2",
-          "height": 10288,
-          "width": 8872,
-          "partOf": [
-            {
-              "id": "https://curio.lib.utexas.edu/canvas/Sanborn Fire Insurance Maps [Beaumont, Texas, 1941, Sheet 73].json",
-              "type": "Canvas",
-              "label": {
-                "none": [
-                  "Sanborn Fire Insurance Maps [Beaumont, Texas, 1941, Sheet 73]"
-                ]
-              },
-              "partOf": [
-                {
-                  "id": "https://curio.lib.utexas.edu/assets/DAMS/utlmaps/utlmaps_6604d7e6-8070-4458-9342-414eb766d7d1/manifests/2/utlmaps_6604d7e6-8070-4458-9342-414eb766d7d1.json",
-                  "type": "Manifest",
-                  "label": {
-                    "en": [
-                      "Sanborn Fire Insurance Maps [Beaumont, Texas, 1941, Sheet 73]"
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "provider": [
-            {
-              "label": {
-                "none": [
-                  "University of Texas Libraries"
-                ]
-              },
-              "homepage": [
-                {
-                  "id": "https://lib.utexas.edu/"
-                }
-              ]
-            }
-          ]
-        },
-        "selector": {
-          "type": "SvgSelector",
-          "value": "<svg width=\"8872\" height=\"10288\"><polygon points=\"0,0 0,10288 8872,10288 8872,0\" /></svg>"
-        }
-      },
-      "body": {
-        "type": "FeatureCollection",
-        "transformation": {
-          "type": "polynomial",
-          "options": {
-            "order": 1
-          }
-        },
-        "features": [
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                1437,
-                9398
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.1180180767604,
-                30.08684757289798
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                7276,
-                9386
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.11798793960722,
-                30.084833370503812
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                1388,
-                3784
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.11575784795325,
-                30.086886982105142
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                4286,
-                931
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.1145754245896,
-                30.085887600807812
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                4303,
-                6563
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.1168702240078,
-                30.085857705488493
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                1367,
-                6534
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.11690356107071,
-                30.086862011577793
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                7217,
-                803
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.11455670605619,
-                30.08490279429641
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                4317,
-                3730
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.11572593400655,
-                30.08587509876313
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                7230,
-                6535
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.11684136159552,
-                30.084856068067694
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                4373,
-                9388
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.11800620100657,
-                30.085838845365043
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                7200,
-                3717
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.11569557526128,
-                30.084871980488362
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                1378,
-                908
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.11461207198141,
-                30.086904178411956
-              ]
-            }
-          }
-        ],
-        "_allmaps": {
-          "id": "https://annotations.allmaps.org/maps/63867d21678ad148",
-          "version": "https://annotations.allmaps.org/maps/63867d21678ad148@40c96e28780e5a4d",
-          "image": {
-            "id": "https://annotations.allmaps.org/images/3ee8d2017adbaa07",
-            "version": "https://annotations.allmaps.org/images/3ee8d2017adbaa07@6aff10029e82999e",
-            "canvases": [
-              {
-                "id": "https://annotations.allmaps.org/canvases/847e4c33d39cdf50",
-                "manifests": [
-                  {
-                    "id": "https://annotations.allmaps.org/manifests/db224ba9708f00e7"
-                  }
-                ]
-              }
-            ]
-          },
-          "analysis": {
-            "errors": [],
-            "warnings": []
-          },
-          "year": 1941,
-          "scale": 25.976886,
-          "area": 135262.78
-        }
-      }
-    },
-    {
-      "id": "https://annotations.allmaps.org/maps/9aed21db1b5ed0c2",
-      "type": "Annotation",
-      "@context": [
-        "https://schemas.allmaps.org/annotation-metadata/1/context.json",
-        "http://iiif.io/api/extension/georef/1/context.json",
-        "http://iiif.io/api/presentation/3/context.json"
-      ],
-      "created": "2026-11-28T02:39:20.867Z",
-      "modified": "2026-11-28T02:39:20.867Z",
-      "motivation": "georeferencing",
-      "target": {
-        "type": "SpecificResource",
-        "source": {
-          "id": "https://iiif.lib.utexas.edu/iiif/2/utldams_utlmaps_8e122112-117a-4fd1-8b04-d569cdb03f01.jp2",
-          "type": "ImageService2",
-          "height": 10288,
-          "width": 8872,
-          "partOf": [
-            {
-              "id": "https://curio.lib.utexas.edu/canvas/Sanborn Fire Insurance Maps [Beaumont, Texas, 1941, Sheet 70].json",
-              "type": "Canvas",
-              "label": {
-                "none": [
-                  "Sanborn Fire Insurance Maps [Beaumont, Texas, 1941, Sheet 70]"
-                ]
-              },
-              "partOf": [
-                {
-                  "id": "https://curio.lib.utexas.edu/assets/DAMS/utlmaps/utlmaps_8e122112-117a-4fd1-8b04-d569cdb03f01/manifests/2/utlmaps_8e122112-117a-4fd1-8b04-d569cdb03f01.json",
-                  "type": "Manifest",
-                  "label": {
-                    "en": [
-                      "Sanborn Fire Insurance Maps [Beaumont, Texas, 1941, Sheet 70]"
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "provider": [
-            {
-              "label": {
-                "none": [
-                  "University of Texas Libraries"
-                ]
-              },
-              "homepage": [
-                {
-                  "id": "https://lib.utexas.edu/"
-                }
-              ]
-            }
-          ]
-        },
-        "selector": {
-          "type": "SvgSelector",
-          "value": "<svg width=\"8872\" height=\"10288\"><polygon points=\"0,0 0,10288 8872,10288 8872,0\" /></svg>"
-        }
-      },
-      "body": {
-        "type": "FeatureCollection",
-        "transformation": {
-          "type": "polynomial",
-          "options": {
-            "order": 1
-          }
-        },
-        "features": [
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                4934,
-                840
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.11182125844148,
-                30.082915358107375
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                7754,
-                904
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.1106938396455,
-                30.08291260253189
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                4257,
-                2846
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.11206428021273,
-                30.0821781698576
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                7728,
-                3687
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.1106316676911,
-                30.08193283996087
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                4969,
-                3641
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.11173279838226,
-                30.08190919215619
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                1207,
-                6586
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.11325582291825,
-                30.080913286503176
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                566,
-                9810
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.11350499285163,
-                30.079818565375657
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                1003,
-                508
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.11336624894936,
-                30.08299182464332
-              ]
-            }
-          }
-        ],
-        "_allmaps": {
-          "id": "https://annotations.allmaps.org/maps/9aed21db1b5ed0c2",
-          "version": "https://annotations.allmaps.org/maps/9aed21db1b5ed0c2@dfe9bfc969e2f35c",
-          "image": {
-            "id": "https://annotations.allmaps.org/images/e742526b5011044b",
-            "version": "https://annotations.allmaps.org/images/e742526b5011044b@10d5cb37884be401",
-            "canvases": [
-              {
-                "id": "https://annotations.allmaps.org/canvases/86a8fa38e4e61fe8",
-                "manifests": [
-                  {
-                    "id": "https://annotations.allmaps.org/manifests/fcd52b3a08bdcbd9"
-                  }
-                ]
-              }
-            ]
-          },
-          "analysis": {
-            "errors": [],
-            "warnings": []
-          },
-          "year": 1941,
-          "scale": 26.072874,
-          "area": 134268.66
-        }
-      }
-    },
-    {
-      "id": "https://annotations.allmaps.org/maps/2a2e11a96f6a0b08",
-      "type": "Annotation",
-      "@context": [
-        "https://schemas.allmaps.org/annotation-metadata/1/context.json",
-        "http://iiif.io/api/extension/georef/1/context.json",
-        "http://iiif.io/api/presentation/3/context.json"
-      ],
-      "created": "2026-11-28T02:35:17.381Z",
-      "modified": "2026-11-28T02:35:17.381Z",
-      "motivation": "georeferencing",
-      "target": {
-        "type": "SpecificResource",
-        "source": {
-          "id": "https://iiif.lib.utexas.edu/iiif/2/utldams_utlmaps_f41768d2-24ec-4928-81d2-28c27637be99.jp2",
-          "type": "ImageService2",
-          "height": 10288,
-          "width": 8872,
-          "partOf": [
-            {
-              "id": "https://curio.lib.utexas.edu/canvas/Sanborn Fire Insurance Maps [Beaumont, Texas, 1941, Sheet 101].json",
-              "type": "Canvas",
-              "label": {
-                "none": [
-                  "Sanborn Fire Insurance Maps [Beaumont, Texas, 1941, Sheet 101]"
-                ]
-              },
-              "partOf": [
-                {
-                  "id": "https://curio.lib.utexas.edu/assets/DAMS/utlmaps/utlmaps_f41768d2-24ec-4928-81d2-28c27637be99/manifests/2/utlmaps_f41768d2-24ec-4928-81d2-28c27637be99.json",
-                  "type": "Manifest",
-                  "label": {
-                    "en": [
-                      "Sanborn Fire Insurance Maps [Beaumont, Texas, 1941, Sheet 101]"
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "provider": [
-            {
-              "label": {
-                "none": [
-                  "University of Texas Libraries"
-                ]
-              },
-              "homepage": [
-                {
-                  "id": "https://lib.utexas.edu/"
-                }
-              ]
-            }
-          ]
-        },
-        "selector": {
-          "type": "SvgSelector",
-          "value": "<svg width=\"8872\" height=\"10288\"><polygon points=\"0,0 0,10288 8872,10288 8872,0\" /></svg>"
-        }
-      },
-      "body": {
-        "type": "FeatureCollection",
-        "transformation": {
-          "type": "polynomial",
-          "options": {
-            "order": 1
-          }
-        },
-        "features": [
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                8318,
-                9836
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.10953293979722,
-                30.073278433917583
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                3216,
-                7408
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.11359665095807,
-                30.074932317796524
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                7862,
-                2756
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.10997165764506,
-                30.07823624566221
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                7999,
-                807
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.10987202848567,
-                30.079630523199228
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                973,
-                335
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.11545239666592,
-                30.07993125338813
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                1014,
-                4229
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.11541955006122,
-                30.077155666620047
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                6525,
-                3901
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.11099972661516,
-                30.077458501671146
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                7520,
-                6771
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.11019755008172,
-                30.075424855477696
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                2122,
-                7351
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.1144754272918,
-                30.07495999449154
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                7405,
-                8760
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.11030443584684,
-                30.074024339275514
-              ]
-            }
-          },
-          {
-            "type": "Feature",
-            "properties": {
-              "resourceCoords": [
-                998,
-                7324
-              ]
-            },
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                -94.11538282841364,
-                30.074972296327626
-              ]
-            }
-          }
-        ],
-        "_allmaps": {
-          "id": "https://annotations.allmaps.org/maps/2a2e11a96f6a0b08",
-          "version": "https://annotations.allmaps.org/maps/2a2e11a96f6a0b08@be3411a9161b980e",
-          "image": {
-            "id": "https://annotations.allmaps.org/images/0327c412ec615bbc",
-            "version": "https://annotations.allmaps.org/images/0327c412ec615bbc@8590eb27202f9b2a",
-            "thumbnail": [
-              {
-                "id": "https://thumbnails.allmaps.org/0327c412ec615bbc/256.webp",
-                "type": "Image",
-                "format": "image/webp",
-                "width": 221,
-                "height": 256
-              },
-              {
-                "id": "https://thumbnails.allmaps.org/0327c412ec615bbc/512.webp",
-                "type": "Image",
-                "format": "image/webp",
-                "width": 442,
-                "height": 512
-              },
-              {
-                "id": "https://thumbnails.allmaps.org/0327c412ec615bbc/1024.webp",
-                "type": "Image",
-                "format": "image/webp",
-                "width": 883,
-                "height": 1024
-              }
-            ],
-            "canvases": [
-              {
-                "id": "https://annotations.allmaps.org/canvases/2dd64d3deaab0ff6",
-                "manifests": [
-                  {
-                    "id": "https://annotations.allmaps.org/manifests/f6ec006427d2fbdd"
-                  }
-                ]
-              }
-            ]
-          },
-          "analysis": {
-            "errors": [],
-            "warnings": []
-          },
-          "prominentColors": [
-            {
-              "rgb": [
-                247,
-                243,
-                233
-              ],
-              "share": 0.815
-            },
-            {
-              "rgb": [
-                193,
-                188,
-                177
-              ],
-              "share": 0.09
-            }
-          ],
-          "year": 1941,
-          "scale": 12.915691,
-          "area": 547163.63
         }
       }
     }
