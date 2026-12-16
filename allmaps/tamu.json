@@ -21,6 +21,28 @@
           "type": "ImageService2",
           "height": 6783,
           "width": 8556,
+          "partOf": [
+            {
+              "id": "https://digitalcollections.library.tamu.edu/do/ab0c6347-b8b7-4d0f-b84b-66e118aa5be5/iiif/canvas/p1",
+              "type": "Canvas",
+              "label": {
+                "en": [
+                  "Verso"
+                ]
+              },
+              "partOf": [
+                {
+                  "id": "https://digitalcollections.library.tamu.edu/do/ab0c6347-b8b7-4d0f-b84b-66e118aa5be5/metadata/iiifmanifest/default.jsonld",
+                  "type": "Manifest",
+                  "label": {
+                    "en": [
+                      "Tabvla X Asiae : hæ sunt e cognitis totius orbis : prouinciis feu præfecturis quas decima Asiæ tabula complectitur, India intra…"
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
           "provider": [
             {
               "label": {
@@ -105,8 +127,51 @@
           "image": {
             "id": "https://annotations.allmaps.org/images/a7f94618dfc87438",
             "version": "https://annotations.allmaps.org/images/a7f94618dfc87438@32e36fb6f0685999",
-            "canvases": []
+            "thumbnail": [
+              {
+                "id": "https://thumbnails.allmaps.org/a7f94618dfc87438/256.webp",
+                "type": "Image",
+                "format": "image/webp",
+                "width": 256,
+                "height": 203
+              },
+              {
+                "id": "https://thumbnails.allmaps.org/a7f94618dfc87438/512.webp",
+                "type": "Image",
+                "format": "image/webp",
+                "width": 512,
+                "height": 406
+              },
+              {
+                "id": "https://thumbnails.allmaps.org/a7f94618dfc87438/1024.webp",
+                "type": "Image",
+                "format": "image/webp",
+                "width": 1024,
+                "height": 812
+              }
+            ],
+            "canvases": [
+              {
+                "id": "https://annotations.allmaps.org/canvases/bdcd7fc33286987f",
+                "manifests": [
+                  {
+                    "id": "https://annotations.allmaps.org/manifests/90e1f6f34b351974"
+                  }
+                ]
+              }
+            ]
           },
+          "analysis": {
+            "errors": [
+              "constructingtriangulatedwarpedmapfailed",
+              "constructingwarpedmapfailed",
+              "gcpincompleteresource"
+            ],
+            "warnings": [
+              "gcpoutlier"
+            ]
+          },
+          "year": 1535,
           "scale": 0.224026,
           "area": 175542293.29
         }
@@ -364,6 +429,29 @@
           "image": {
             "id": "https://annotations.allmaps.org/images/3e335f342f48dae0",
             "version": "https://annotations.allmaps.org/images/3e335f342f48dae0@897da62b3929c9ba",
+            "thumbnail": [
+              {
+                "id": "https://thumbnails.allmaps.org/3e335f342f48dae0/256.webp",
+                "type": "Image",
+                "format": "image/webp",
+                "width": 256,
+                "height": 215
+              },
+              {
+                "id": "https://thumbnails.allmaps.org/3e335f342f48dae0/512.webp",
+                "type": "Image",
+                "format": "image/webp",
+                "width": 512,
+                "height": 430
+              },
+              {
+                "id": "https://thumbnails.allmaps.org/3e335f342f48dae0/1024.webp",
+                "type": "Image",
+                "format": "image/webp",
+                "width": 1024,
+                "height": 859
+              }
+            ],
             "canvases": [
               {
                 "id": "https://annotations.allmaps.org/canvases/4e3d49fdd42fbbd3",
@@ -609,6 +697,29 @@
           "image": {
             "id": "https://annotations.allmaps.org/images/3e335f342f48dae0",
             "version": "https://annotations.allmaps.org/images/3e335f342f48dae0@897da62b3929c9ba",
+            "thumbnail": [
+              {
+                "id": "https://thumbnails.allmaps.org/3e335f342f48dae0/256.webp",
+                "type": "Image",
+                "format": "image/webp",
+                "width": 256,
+                "height": 215
+              },
+              {
+                "id": "https://thumbnails.allmaps.org/3e335f342f48dae0/512.webp",
+                "type": "Image",
+                "format": "image/webp",
+                "width": 512,
+                "height": 430
+              },
+              {
+                "id": "https://thumbnails.allmaps.org/3e335f342f48dae0/1024.webp",
+                "type": "Image",
+                "format": "image/webp",
+                "width": 1024,
+                "height": 859
+              }
+            ],
             "canvases": [
               {
                 "id": "https://annotations.allmaps.org/canvases/4e3d49fdd42fbbd3",
